@@ -1,0 +1,111 @@
+{
+ "date": "2026-11-29",
+ "added": [],
+ "removed": [
+  {
+   "id": "moonshotai/kimi-k2",
+   "name": "MoonshotAI: Kimi K2 0711"
+  }
+ ],
+ "price_changes": [
+  {
+   "id": "moonshotai/kimi-k3.1-pro",
+   "name": "MoonshotAI: Kimi K3.1 Pro",
+   "field": "pin",
+   "from": "2.403e-07",
+   "to": "2.53e-07",
+   "pct": 5.3,
+   "direction": "up"
+  },
+  {
+   "id": "moonshotai/kimi-k3.1-pro",
+   "name": "MoonshotAI: Kimi K3.1 Pro",
+   "field": "pout",
+   "from": "8.4023e-06",
+   "to": "8.8e-06",
+   "pct": 4.7,
+   "direction": "up"
+  },
+  {
+   "id": "moonshotai/kimi-k3.1-pro",
+   "name": "MoonshotAI: Kimi K3.1 Pro",
+   "field": "pcr",
+   "from": "2e-07",
+   "to": "1.8e-07",
+   "pct": -10.0,
+   "direction": "down"
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "name": "NVIDIA: Nemotron 3 Ultra",
+   "field": "pout",
+   "from": "2.2e-06",
+   "to": "2.15e-06",
+   "pct": -2.3,
+   "direction": "down"
+  },
+  {
+   "id": "openai/gpt-oss-20b",
+   "name": "OpenAI: gpt-oss-20b",
+   "field": "pin",
+   "from": "3e-08",
+   "to": "7.5e-08",
+   "pct": 150.0,
+   "direction": "up"
+  },
+  {
+   "id": "openai/gpt-oss-20b",
+   "name": "OpenAI: gpt-oss-20b",
+   "field": "pout",
+   "from": "1.3e-07",
+   "to": "3e-07",
+   "pct": 130.8,
+   "direction": "up"
+  },
+  {
+   "id": "openai/gpt-oss-20b",
+   "name": "OpenAI: gpt-oss-20b",
+   "field": "pcr",
+   "from": "3e-08",
+   "to": "3.75e-08",
+   "pct": 25.0,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pin",
+   "from": "8.5e-08",
+   "to": "7.8e-08",
+   "pct": -8.2,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pout",
+   "from": "1.25e-07",
+   "to": "1.14e-07",
+   "pct": -8.8,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pcr",
+   "from": "7.65e-08",
+   "to": "7e-08",
+   "pct": -8.5,
+   "direction": "down"
+  }
+ ],
+ "counts": {
+  "models": 475,
+  "added": 0,
+  "removed": 1,
+  "price_changes": 10,
+  "drops": 5,
+  "hikes": 5
+ },
+ "baseline": "2026-11-28"
+}

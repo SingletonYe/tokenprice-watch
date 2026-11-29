@@ -348,6 +348,18 @@
   "ci": 20.5
  },
  {
+  "id": "moonshotai/kimi-k2",
+  "name": "MoonshotAI: Kimi K2 0711",
+  "last_seen": "2026-11-28",
+  "ctx": 131072,
+  "pin": "5.7e-07",
+  "pout": "2.3e-06",
+  "pcr": null,
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
   "id": "moonshotai/kimi-k2-thinking",
   "name": "MoonshotAI: Kimi K2 Thinking",
   "last_seen": "2026-11-24",
