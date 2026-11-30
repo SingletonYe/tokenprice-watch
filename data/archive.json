@@ -1,5 +1,17 @@
 [
  {
+  "id": "anthropic/claude-sonnet-4.5:batch",
+  "name": "Anthropic: Claude Sonnet 4.5 (batch)",
+  "last_seen": "2026-11-29",
+  "ctx": 1000000,
+  "pin": "1.5e-06",
+  "pout": "7.5e-06",
+  "pcr": "1.5e-07",
+  "pcw": "1.875e-06",
+  "iq": null,
+  "ci": null
+ },
+ {
   "id": "arcee-ai/trinity-large-thinking",
   "name": "Arcee AI: Trinity Large Thinking",
   "last_seen": "2026-10-25",
@@ -163,6 +175,18 @@
   "pin": "1e-07",
   "pout": "3.5e-07",
   "pcr": "1e-08",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "inclusionai/ling-3.0-tiny",
+  "name": "inclusionAI: Ling 3.0 Tiny",
+  "last_seen": "2026-11-29",
+  "ctx": 262144,
+  "pin": "1.5e-08",
+  "pout": "4.5e-08",
+  "pcr": "3e-09",
   "pcw": null,
   "iq": null,
   "ci": null
@@ -348,6 +372,30 @@
   "ci": 20.5
  },
  {
+  "id": "moondream/moondream3-preview",
+  "name": "Moondream: Moondream 3 Preview",
+  "last_seen": "2026-11-29",
+  "ctx": 32000,
+  "pin": "3e-07",
+  "pout": "2.5e-06",
+  "pcr": null,
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "moondream/moondream3.1-9b-a2b",
+  "name": "Moondream: Moondream 3.1",
+  "last_seen": "2026-11-29",
+  "ctx": 32000,
+  "pin": "3e-07",
+  "pout": "2.5e-06",
+  "pcr": null,
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
   "id": "moonshotai/kimi-k2",
   "name": "MoonshotAI: Kimi K2 0711",
   "last_seen": "2026-11-28",
@@ -367,6 +415,42 @@
   "pin": "6e-07",
   "pout": "2.5e-06",
   "pcr": "1.5e-07",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "nex-agi/nex-n2.5-mini",
+  "name": "Nex AGI: Nex-N2.5-Mini",
+  "last_seen": "2026-11-29",
+  "ctx": 262144,
+  "pin": "2.5e-08",
+  "pout": "1e-07",
+  "pcr": "2.5e-09",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "nex-agi/nex-n2.5-pro",
+  "name": "Nex AGI: Nex-N2.5-Pro",
+  "last_seen": "2026-11-29",
+  "ctx": 262144,
+  "pin": "7.5e-08",
+  "pout": "2.5e-07",
+  "pcr": "1.5e-08",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "nex-agi/nex-n2.6",
+  "name": "Nex AGI: Nex-N2.6",
+  "last_seen": "2026-11-29",
+  "ctx": 262144,
+  "pin": "1.2e-07",
+  "pout": "4e-07",
+  "pcr": "2.4e-08",
   "pcw": null,
   "iq": null,
   "ci": null
@@ -406,6 +490,18 @@
   "pcw": null,
   "iq": 12.8,
   "ci": 37.7
+ },
+ {
+  "id": "nvidia/nemotron-3.5-content-safety",
+  "name": "NVIDIA: Nemotron 3.5 Content Safety",
+  "last_seen": "2026-11-29",
+  "ctx": 131072,
+  "pin": "2e-07",
+  "pout": "2e-07",
+  "pcr": null,
+  "pcw": null,
+  "iq": null,
+  "ci": null
  },
  {
   "id": "nvidia/nemotron-3.5-content-safety:free",
@@ -823,6 +919,18 @@
   "pin": "0",
   "pout": "0",
   "pcr": null,
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "z-ai/glm-5.2:batch",
+  "name": "Z.ai: GLM 5.2 (batch)",
+  "last_seen": "2026-11-29",
+  "ctx": 1048576,
+  "pin": "3.22e-07",
+  "pout": "9.89e-07",
+  "pcr": "1.09e-07",
   "pcw": null,
   "iq": null,
   "ci": null
