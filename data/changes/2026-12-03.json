@@ -1,0 +1,419 @@
+{
+ "date": "2026-12-03",
+ "added": [
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)"
+  },
+  {
+   "id": "particle-ai/particle-1:free",
+   "name": "Particle AI: Particle-1 (free)"
+  },
+  {
+   "id": "recursive/flint-v1.1:free",
+   "name": "Recursive: Flint 1.1 (free)"
+  },
+  {
+   "id": "z-ai/glm-5.3-flash:tee",
+   "name": "Z.ai: GLM 5.3 Flash (TEE)"
+  },
+  {
+   "id": "z-ai/glm-5.4",
+   "name": "Z.ai: GLM 5.4"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest:tee",
+   "name": "DeepSeek: DeepSeek Flash Latest (TEE)"
+  },
+  {
+   "id": "~recursive/flint-latest:free",
+   "name": "Recursive: Flint Latest (free)"
+  },
+  {
+   "id": "~z-ai/glm-flash-latest:tee",
+   "name": "Z.ai: GLM Flash Latest (TEE)"
+  }
+ ],
+ "removed": [
+  {
+   "id": "inclusionai/ling-3.2-flash",
+   "name": "inclusionAI: Ling 3.2 Flash"
+  },
+  {
+   "id": "moonshotai/kimi-k2-0905",
+   "name": "MoonshotAI: Kimi K2 0905"
+  },
+  {
+   "id": "openai/gpt-4-turbo:batch",
+   "name": "OpenAI: GPT-4 Turbo (batch)"
+  },
+  {
+   "id": "openai/gpt-4.1-nano:batch",
+   "name": "OpenAI: GPT-4.1 Nano (batch)"
+  },
+  {
+   "id": "openai/o3-mini:batch",
+   "name": "OpenAI: o3 Mini (batch)"
+  },
+  {
+   "id": "openai/o4-mini:batch",
+   "name": "OpenAI: o4 Mini (batch)"
+  },
+  {
+   "id": "recursive/flint-v1.0:free",
+   "name": "Recursive: Flint (free)"
+  },
+  {
+   "id": "stepfun/step-5-preview",
+   "name": "StepFun: Step 5 Preview"
+  },
+  {
+   "id": "upstage/solar-mini4",
+   "name": "Upstage: Solar Mini 4"
+  }
+ ],
+ "price_changes": [
+  {
+   "id": "deepseek/deepseek-r1-0528",
+   "name": "DeepSeek: R1 0528",
+   "field": "pout",
+   "from": "2.18e-06",
+   "to": "2.15e-06",
+   "pct": -1.4,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-r1-0528",
+   "name": "DeepSeek: R1 0528",
+   "field": "pcr",
+   "from": null,
+   "to": "3.5e-07",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash",
+   "name": "DeepSeek: DeepSeek V4 Flash 0423",
+   "field": "pin",
+   "from": "1.2e-07",
+   "to": "9e-08",
+   "pct": -25.0,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash",
+   "name": "DeepSeek: DeepSeek V4 Flash 0423",
+   "field": "pout",
+   "from": "1.7e-07",
+   "to": "1.8e-07",
+   "pct": 5.9,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash",
+   "name": "DeepSeek: DeepSeek V4 Flash 0423",
+   "field": "pcr",
+   "from": "2.4e-08",
+   "to": "1.8e-08",
+   "pct": -25.0,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-0731",
+   "name": "DeepSeek: DeepSeek V4 Flash 0731",
+   "field": "pin",
+   "from": "4.56e-08",
+   "to": "1.3e-07",
+   "pct": 185.1,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-0731",
+   "name": "DeepSeek: DeepSeek V4 Flash 0731",
+   "field": "pout",
+   "from": "2.7e-07",
+   "to": "2.3e-07",
+   "pct": -14.8,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-0731",
+   "name": "DeepSeek: DeepSeek V4 Flash 0731",
+   "field": "pcr",
+   "from": "3.5e-08",
+   "to": "1.25e-07",
+   "pct": 257.1,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pin",
+   "from": "7.5386e-07",
+   "to": "8.88188e-07",
+   "pct": 17.8,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pout",
+   "from": "1.5099e-06",
+   "to": "1.5082e-06",
+   "pct": -0.1,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pcr",
+   "from": "2.1e-07",
+   "to": "2e-07",
+   "pct": -4.8,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "field": "pin",
+   "from": "1.11e-07",
+   "to": "2.475e-07",
+   "pct": 123.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "field": "pout",
+   "from": "4.3e-06",
+   "to": "4.4e-06",
+   "pct": 2.3,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "field": "pcr",
+   "from": "9.7e-08",
+   "to": "2.5e-07",
+   "pct": 157.7,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "name": "DeepSeek: DeepSeek V4.1 Flash",
+   "field": "pout",
+   "from": "5.67e-07",
+   "to": "4.8e-07",
+   "pct": -15.3,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "field": "pin",
+   "from": "7.65e-08",
+   "to": "9e-08",
+   "pct": 17.6,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "field": "pout",
+   "from": "2.55e-07",
+   "to": "3e-07",
+   "pct": 17.6,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "field": "pcr",
+   "from": "4.25e-08",
+   "to": "5e-08",
+   "pct": 17.6,
+   "direction": "up"
+  },
+  {
+   "id": "meta/muse-ember",
+   "name": "Meta: Muse Ember",
+   "field": "pcw",
+   "from": "1.25e-07",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "meta/muse-glimmer-30b",
+   "name": "Meta: Muse Glimmer 30B",
+   "field": "pin",
+   "from": "3e-07",
+   "to": "2.5e-07",
+   "pct": -16.7,
+   "direction": "down"
+  },
+  {
+   "id": "meta/muse-glimmer-30b",
+   "name": "Meta: Muse Glimmer 30B",
+   "field": "pout",
+   "from": "1.2e-06",
+   "to": "1.1e-06",
+   "pct": -8.3,
+   "direction": "down"
+  },
+  {
+   "id": "meta/muse-glimmer-30b",
+   "name": "Meta: Muse Glimmer 30B",
+   "field": "pcr",
+   "from": "4e-08",
+   "to": "3e-08",
+   "pct": -25.0,
+   "direction": "down"
+  },
+  {
+   "id": "moonshotai/kimi-k2.5",
+   "name": "MoonshotAI: Kimi K2.5",
+   "field": "pin",
+   "from": "6e-07",
+   "to": "5e-07",
+   "pct": -16.7,
+   "direction": "down"
+  },
+  {
+   "id": "moonshotai/kimi-k2.5",
+   "name": "MoonshotAI: Kimi K2.5",
+   "field": "pout",
+   "from": "3e-06",
+   "to": "2.5e-06",
+   "pct": -16.7,
+   "direction": "down"
+  },
+  {
+   "id": "moonshotai/kimi-k2.5",
+   "name": "MoonshotAI: Kimi K2.5",
+   "field": "pcr",
+   "from": null,
+   "to": "1.5e-07",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "field": "pin",
+   "from": "1e-07",
+   "to": "1.16e-07",
+   "pct": 16.0,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "field": "pout",
+   "from": "8.9e-07",
+   "to": "8.67e-07",
+   "pct": -2.6,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "field": "pcr",
+   "from": "3.5e-08",
+   "to": "1.04e-07",
+   "pct": 197.1,
+   "direction": "up"
+  },
+  {
+   "id": "xiaomi/mimo-v2.6-flash-mopd",
+   "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+   "field": "pin",
+   "from": "5e-07",
+   "to": "2.5e-07",
+   "pct": -50.0,
+   "direction": "down"
+  },
+  {
+   "id": "xiaomi/mimo-v2.6-flash-mopd",
+   "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+   "field": "pout",
+   "from": "1e-06",
+   "to": "5e-07",
+   "pct": -50.0,
+   "direction": "down"
+  },
+  {
+   "id": "xiaomi/mimo-v2.6-flash-mopd",
+   "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+   "field": "pcr",
+   "from": "5e-08",
+   "to": "2.5e-08",
+   "pct": -50.0,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-5.3",
+   "name": "Z.ai: GLM 5.3",
+   "field": "pin",
+   "from": "6.99e-08",
+   "to": "6.97e-08",
+   "pct": -0.3,
+   "direction": "down"
+  },
+  {
+   "id": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "field": "pin",
+   "from": "9.99e-08",
+   "to": "2.475e-07",
+   "pct": 147.7,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "field": "pcr",
+   "from": "9.99e-08",
+   "to": "2.5e-07",
+   "pct": 150.3,
+   "direction": "up"
+  },
+  {
+   "id": "~z-ai/glm-latest",
+   "name": "Z.ai: GLM Latest",
+   "field": "pin",
+   "from": "6.98e-08",
+   "to": "1.2e-06",
+   "pct": 1619.2,
+   "direction": "up"
+  },
+  {
+   "id": "~z-ai/glm-latest",
+   "name": "Z.ai: GLM Latest",
+   "field": "pout",
+   "from": "1.32e-06",
+   "to": "4e-06",
+   "pct": 203.0,
+   "direction": "up"
+  },
+  {
+   "id": "~z-ai/glm-latest",
+   "name": "Z.ai: GLM Latest",
+   "field": "pcr",
+   "from": "7.03e-08",
+   "to": "1e-07",
+   "pct": 42.2,
+   "direction": "up"
+  }
+ ],
+ "counts": {
+  "models": 468,
+  "added": 8,
+  "removed": 9,
+  "price_changes": 37,
+  "drops": 17,
+  "hikes": 20
+ },
+ "baseline": "2026-12-02"
+}
