@@ -1,0 +1,383 @@
+{
+ "date": "2026-12-05",
+ "added": [
+  {
+   "id": "anthropic/claude-mythos-5",
+   "name": "Anthropic: Claude Mythos 5"
+  },
+  {
+   "id": "anthropic/claude-mythos-5.1",
+   "name": "Anthropic: Claude Mythos 5.1"
+  },
+  {
+   "id": "anthropic/claude-mythos-5.2",
+   "name": "Anthropic: Claude Mythos 5.2"
+  },
+  {
+   "id": "openai/gpt-5.6-cyber",
+   "name": "OpenAI: GPT-5.6 Cyber"
+  },
+  {
+   "id": "stealth/tinsel-alpha",
+   "name": "Tinsel Alpha"
+  }
+ ],
+ "removed": [
+  {
+   "id": "anthracite-org/magnum-v4-72b",
+   "name": "Magnum v4 72B"
+  },
+  {
+   "id": "mancer/weaver",
+   "name": "Mancer: Weaver (alpha)"
+  },
+  {
+   "id": "undi95/remm-slerp-l2-13b",
+   "name": "ReMM SLERP 13B"
+  }
+ ],
+ "price_changes": [
+  {
+   "id": "amazon/nova-2-lite-v1",
+   "name": "Amazon: Nova 2 Lite",
+   "field": "pin",
+   "from": "3e-07",
+   "to": "3.3e-07",
+   "pct": 10.0,
+   "direction": "up"
+  },
+  {
+   "id": "amazon/nova-2-lite-v1",
+   "name": "Amazon: Nova 2 Lite",
+   "field": "pout",
+   "from": "2.5e-06",
+   "to": "2.75e-06",
+   "pct": 10.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v3.2",
+   "name": "DeepSeek: DeepSeek V3.2",
+   "field": "pin",
+   "from": "2.59e-07",
+   "to": "2.8e-07",
+   "pct": 8.1,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v3.2",
+   "name": "DeepSeek: DeepSeek V3.2",
+   "field": "pout",
+   "from": "8e-07",
+   "to": "4.2e-07",
+   "pct": -47.5,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v3.2",
+   "name": "DeepSeek: DeepSeek V3.2",
+   "field": "pcr",
+   "from": "1.4e-07",
+   "to": "2.8e-08",
+   "pct": -80.0,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pin",
+   "from": "8.4852e-07",
+   "to": "8.9e-07",
+   "pct": 4.9,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pout",
+   "from": "1.5217e-06",
+   "to": "1.5069e-06",
+   "pct": -1.0,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "field": "pin",
+   "from": "2.245e-07",
+   "to": "1.307e-07",
+   "pct": -41.8,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "field": "pcr",
+   "from": "2.2e-07",
+   "to": "1.3e-07",
+   "pct": -40.9,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "field": "pin",
+   "from": "9e-08",
+   "to": "6.75e-08",
+   "pct": -25.0,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "field": "pout",
+   "from": "3e-07",
+   "to": "2.25e-07",
+   "pct": -25.0,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "field": "pcr",
+   "from": "5e-08",
+   "to": "3.75e-08",
+   "pct": -25.0,
+   "direction": "down"
+  },
+  {
+   "id": "gryphe/mythomax-l2-13b",
+   "name": "MythoMax 13B",
+   "field": "pin",
+   "from": "3e-07",
+   "to": "8e-08",
+   "pct": -73.3,
+   "direction": "down"
+  },
+  {
+   "id": "gryphe/mythomax-l2-13b",
+   "name": "MythoMax 13B",
+   "field": "pout",
+   "from": "5e-07",
+   "to": "1.1e-07",
+   "pct": -78.0,
+   "direction": "down"
+  },
+  {
+   "id": "gryphe/mythomax-l2-13b",
+   "name": "MythoMax 13B",
+   "field": "pcr",
+   "from": "2e-07",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "name": "MiniMax: MiniMax M3.1 Flash",
+   "field": "pin",
+   "from": "1.5e-07",
+   "to": "7.5e-08",
+   "pct": -50.0,
+   "direction": "down"
+  },
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "name": "MiniMax: MiniMax M3.1 Flash",
+   "field": "pout",
+   "from": "6e-07",
+   "to": "3e-07",
+   "pct": -50.0,
+   "direction": "down"
+  },
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "name": "MiniMax: MiniMax M3.1 Flash",
+   "field": "pcr",
+   "from": "1.5e-08",
+   "to": "7.5e-09",
+   "pct": -50.0,
+   "direction": "down"
+  },
+  {
+   "id": "moonshotai/kimi-k2.6",
+   "name": "MoonshotAI: Kimi K2.6",
+   "field": "pin",
+   "from": "6.5e-07",
+   "to": "9.5e-07",
+   "pct": 46.2,
+   "direction": "up"
+  },
+  {
+   "id": "moonshotai/kimi-k2.6",
+   "name": "MoonshotAI: Kimi K2.6",
+   "field": "pout",
+   "from": "3.41e-06",
+   "to": "4e-06",
+   "pct": 17.3,
+   "direction": "up"
+  },
+  {
+   "id": "moonshotai/kimi-k2.6",
+   "name": "MoonshotAI: Kimi K2.6",
+   "field": "pcr",
+   "from": "1.5e-07",
+   "to": "1.6e-07",
+   "pct": 6.7,
+   "direction": "up"
+  },
+  {
+   "id": "moonshotai/kimi-k3",
+   "name": "MoonshotAI: Kimi K3",
+   "field": "pout",
+   "from": "1.6e-05",
+   "to": "1.59e-05",
+   "pct": -0.6,
+   "direction": "down"
+  },
+  {
+   "id": "openai/gpt-oss-120b",
+   "name": "OpenAI: gpt-oss-120b",
+   "field": "pin",
+   "from": "3e-08",
+   "to": "9e-08",
+   "pct": 200.0,
+   "direction": "up"
+  },
+  {
+   "id": "openai/gpt-oss-120b",
+   "name": "OpenAI: gpt-oss-120b",
+   "field": "pout",
+   "from": "1.87e-07",
+   "to": "3.6e-07",
+   "pct": 92.5,
+   "direction": "up"
+  },
+  {
+   "id": "openai/gpt-oss-120b",
+   "name": "OpenAI: gpt-oss-120b",
+   "field": "pcr",
+   "from": "3e-08",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pin",
+   "from": "8.5e-08",
+   "to": "8.3e-08",
+   "pct": -2.4,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pout",
+   "from": "1.25e-07",
+   "to": "1.22e-07",
+   "pct": -2.4,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pcr",
+   "from": "7.65e-08",
+   "to": "7.5e-08",
+   "pct": -2.0,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "field": "pin",
+   "from": "1.2e-07",
+   "to": "1.02e-07",
+   "pct": -15.0,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "field": "pout",
+   "from": "9e-07",
+   "to": "7.65e-07",
+   "pct": -15.0,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "field": "pcr",
+   "from": "1.08e-07",
+   "to": "9.2e-08",
+   "pct": -14.8,
+   "direction": "down"
+  },
+  {
+   "id": "tencent/hy4",
+   "name": "Tencent: Hy4",
+   "field": "pin",
+   "from": "4.17e-07",
+   "to": "8.34e-07",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "tencent/hy4",
+   "name": "Tencent: Hy4",
+   "field": "pout",
+   "from": "1.2505e-06",
+   "to": "2.501e-06",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "tencent/hy4",
+   "name": "Tencent: Hy4",
+   "field": "pcr",
+   "from": "2.1e-08",
+   "to": "4.2e-08",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "field": "pin",
+   "from": "2.245e-07",
+   "to": "1.307e-07",
+   "pct": -41.8,
+   "direction": "down"
+  },
+  {
+   "id": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "field": "pcr",
+   "from": "2.2e-07",
+   "to": "1.3e-07",
+   "pct": -40.9,
+   "direction": "down"
+  },
+  {
+   "id": "~deepseek/deepseek-v4-flash-latest",
+   "name": "DeepSeek: DeepSeek V4 Flash Latest",
+   "field": "pin",
+   "from": "4.56e-08",
+   "to": "4.58e-08",
+   "pct": 0.4,
+   "direction": "up"
+  }
+ ],
+ "counts": {
+  "models": 472,
+  "added": 5,
+  "removed": 3,
+  "price_changes": 37,
+  "drops": 22,
+  "hikes": 15
+ },
+ "baseline": "2026-12-04"
+}
