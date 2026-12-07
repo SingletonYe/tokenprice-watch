@@ -48,6 +48,7 @@
  "anthropic/claude-sonnet-5.5:batch": "Anthropic: Claude Sonnet 5.5 (batch)",
  "anthropic/claude-sonnet-5:batch": "Anthropic: Claude Sonnet 5 (batch)",
  "arcee-ai/trinity-large-thinking": "Arcee AI: Trinity Large Thinking",
+ "baidu/ernie-5.5-flash-preview": "Baidu: ERNIE-5.5-Flash-Preview",
  "baidu/ernie-5.5-flash-preview:free": "Baidu: ERNIE-5.5-Flash-Preview (free)",
  "baidu/ernie-light-dt-1.0-intl": "Baidu: ERNIE-Light-DT-1.0",
  "bytedance-seed/seed-1.6": "ByteDance Seed: Seed 1.6",

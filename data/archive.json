@@ -36,6 +36,18 @@
   "ci": 25.8
  },
  {
+  "id": "baidu/ernie-5.5-flash-preview:free",
+  "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+  "last_seen": "2026-12-06",
+  "ctx": 1024000,
+  "pin": "0",
+  "pout": "0",
+  "pcr": null,
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
   "id": "bytedance-seed/seed-1.6",
   "name": "ByteDance Seed: Seed 1.6",
   "last_seen": "2026-11-10",
@@ -223,18 +235,6 @@
   "pin": "1.5e-08",
   "pout": "4.5e-08",
   "pcr": "3e-09",
-  "pcw": null,
-  "iq": null,
-  "ci": null
- },
- {
-  "id": "inclusionai/ling-3.2-flash",
-  "name": "inclusionAI: Ling 3.2 Flash",
-  "last_seen": "2026-12-02",
-  "ctx": 1048576,
-  "pin": "3e-07",
-  "pout": "9e-07",
-  "pcr": "6e-08",
   "pcw": null,
   "iq": null,
   "ci": null
