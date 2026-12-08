@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-08",
+ "added": [
+  {
+   "id": "google/gemma-4-26b-a4b-it:tee",
+   "name": "Google: Gemma 4 26B A4B  (TEE)"
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b:tee",
+   "name": "Qwen: Qwen4 35B A3B (TEE)"
+  },
+  {
+   "id": "thinkingmachines/inkling-2-mini:tee",
+   "name": "Thinking Machines: Inkling 2 Mini (TEE)"
+  },
+  {
+   "id": "z-ai/glm-5.1:tee",
+   "name": "Z.ai: GLM 5.1 (TEE)"
+  },
+  {
+   "id": "z-ai/glm-5.2:tee",
+   "name": "Z.ai: GLM 5.2 (TEE)"
+  }
+ ],
+ "removed": [
+  {
+   "id": "amazon/nova-premier-v1",
+   "name": "Amazon: Nova Premier 1.0"
+  }
+ ],
+ "price_changes": [
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pin",
+   "from": "7.0656e-07",
+   "to": "8.9e-07",
+   "pct": 26.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pout",
+   "from": "1.5357e-06",
+   "to": "1.5069e-06",
+   "pct": -1.9,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pcr",
+   "from": "2.1e-07",
+   "to": "2e-07",
+   "pct": -4.8,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "field": "pin",
+   "from": "1.259e-07",
+   "to": "3e-07",
+   "pct": 138.3,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "field": "pcr",
+   "from": "1.3e-07",
+   "to": "3e-07",
+   "pct": 130.8,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-3-4b-it",
+   "name": "Google: Gemma 3 4B",
+   "field": "pin",
+   "from": "5e-08",
+   "to": "4e-08",
+   "pct": -20.0,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-3-4b-it",
+   "name": "Google: Gemma 3 4B",
+   "field": "pout",
+   "from": "1e-07",
+   "to": "5e-08",
+   "pct": -50.0,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-3-4b-it",
+   "name": "Google: Gemma 3 4B",
+   "field": "pcr",
+   "from": null,
+   "to": "2e-08",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "field": "pin",
+   "from": "7.65e-08",
+   "to": "4.455e-08",
+   "pct": -41.8,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "field": "pout",
+   "from": "2.295e-07",
+   "to": "1.6335e-07",
+   "pct": -28.8,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "field": "pcr",
+   "from": "3.825e-08",
+   "to": "1.25e-08",
+   "pct": -67.3,
+   "direction": "down"
+  },
+  {
+   "id": "meta/muse-ember",
+   "name": "Meta: Muse Ember",
+   "field": "pcw",
+   "from": null,
+   "to": "1.25e-07",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "name": "MiniMax: MiniMax M3.1 Flash",
+   "field": "pin",
+   "from": "7.5e-08",
+   "to": "1.5e-07",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "name": "MiniMax: MiniMax M3.1 Flash",
+   "field": "pout",
+   "from": "3e-07",
+   "to": "6e-07",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "name": "MiniMax: MiniMax M3.1 Flash",
+   "field": "pcr",
+   "from": "7.5e-09",
+   "to": "1.5e-08",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "openai/gpt-5.6-sol",
+   "name": "OpenAI: GPT-5.6 Sol",
+   "field": "pin",
+   "from": "5e-06",
+   "to": "5.5e-06",
+   "pct": 10.0,
+   "direction": "up"
+  },
+  {
+   "id": "openai/gpt-5.6-sol",
+   "name": "OpenAI: GPT-5.6 Sol",
+   "field": "pout",
+   "from": "3e-05",
+   "to": "3.3e-05",
+   "pct": 10.0,
+   "direction": "up"
+  },
+  {
+   "id": "openai/gpt-5.6-sol",
+   "name": "OpenAI: GPT-5.6 Sol",
+   "field": "pcr",
+   "from": "5e-07",
+   "to": "5.5e-07",
+   "pct": 10.0,
+   "direction": "up"
+  },
+  {
+   "id": "openai/gpt-5.6-sol",
+   "name": "OpenAI: GPT-5.6 Sol",
+   "field": "pcw",
+   "from": "6.25e-06",
+   "to": "6.875e-06",
+   "pct": 10.0,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pin",
+   "from": "8.5e-08",
+   "to": "8.3e-08",
+   "pct": -2.4,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pout",
+   "from": "1.25e-07",
+   "to": "1.22e-07",
+   "pct": -2.4,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pcr",
+   "from": "7.65e-08",
+   "to": "7.5e-08",
+   "pct": -2.0,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "field": "pin",
+   "from": "1.11e-07",
+   "to": "1.2e-07",
+   "pct": 8.1,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "field": "pout",
+   "from": "8.35e-07",
+   "to": "9e-07",
+   "pct": 7.8,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "field": "pcr",
+   "from": "1e-07",
+   "to": "1.08e-07",
+   "pct": 8.0,
+   "direction": "up"
+  },
+  {
+   "id": "tencent/hy3",
+   "name": "Tencent: Hy3",
+   "field": "pin",
+   "from": "8.25e-08",
+   "to": "1.32e-07",
+   "pct": 60.0,
+   "direction": "up"
+  },
+  {
+   "id": "tencent/hy3",
+   "name": "Tencent: Hy3",
+   "field": "pout",
+   "from": "3.3e-07",
+   "to": "5.28e-07",
+   "pct": 60.0,
+   "direction": "up"
+  },
+  {
+   "id": "tencent/hy3",
+   "name": "Tencent: Hy3",
+   "field": "pcr",
+   "from": "2.0625e-08",
+   "to": "3.3e-08",
+   "pct": 60.0,
+   "direction": "up"
+  },
+  {
+   "id": "thinkingmachines/inkling-2-mini",
+   "name": "Thinking Machines: Inkling 2 Mini",
+   "field": "pin",
+   "from": "6e-08",
+   "to": "2.475e-08",
+   "pct": -58.7,
+   "direction": "down"
+  },
+  {
+   "id": "thinkingmachines/inkling-2-mini",
+   "name": "Thinking Machines: Inkling 2 Mini",
+   "field": "pout",
+   "from": "2.4e-07",
+   "to": "9.9e-08",
+   "pct": -58.7,
+   "direction": "down"
+  },
+  {
+   "id": "thinkingmachines/inkling-2-mini",
+   "name": "Thinking Machines: Inkling 2 Mini",
+   "field": "pcr",
+   "from": "1.2e-08",
+   "to": "1.176e-08",
+   "pct": -2.0,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-5.3-flash",
+   "name": "Z.ai: GLM 5.3 Flash",
+   "field": "pin",
+   "from": "3.56e-08",
+   "to": "3.99e-08",
+   "pct": 12.1,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "field": "pin",
+   "from": "1.259e-07",
+   "to": "3e-07",
+   "pct": 138.3,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "field": "pcr",
+   "from": "1.3e-07",
+   "to": "3e-07",
+   "pct": 130.8,
+   "direction": "up"
+  },
+  {
+   "id": "~z-ai/glm-flash-latest",
+   "name": "Z.ai: GLM Flash Latest",
+   "field": "pin",
+   "from": "3.56e-08",
+   "to": "3.99e-08",
+   "pct": 12.1,
+   "direction": "up"
+  }
+ ],
+ "counts": {
+  "models": 469,
+  "added": 5,
+  "removed": 1,
+  "price_changes": 35,
+  "drops": 13,
+  "hikes": 22
+ },
+ "baseline": "2026-12-07"
+}

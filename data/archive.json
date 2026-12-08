@@ -1,5 +1,17 @@
 [
  {
+  "id": "amazon/nova-premier-v1",
+  "name": "Amazon: Nova Premier 1.0",
+  "last_seen": "2026-12-07",
+  "ctx": 1000000,
+  "pin": "2.5e-06",
+  "pout": "1.25e-05",
+  "pcr": "6.25e-07",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
   "id": "anthracite-org/magnum-v4-72b",
   "name": "Magnum v4 72B",
   "last_seen": "2026-12-04",
