@@ -876,6 +876,18 @@
   "ci": null
  },
  {
+  "id": "particle-ai/particle-1:free",
+  "name": "Particle AI: Particle-1 (free)",
+  "last_seen": "2026-12-09",
+  "ctx": 1048576,
+  "pin": "0",
+  "pout": "0",
+  "pcr": null,
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
   "id": "poolside/laguna-s-2.1",
   "name": "Poolside: Laguna S 2.1",
   "last_seen": "2026-10-31",
@@ -1075,6 +1087,18 @@
   "pin": "1.8e-07",
   "pout": "6e-07",
   "pcr": "6e-08",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "tencent/hy4-preview",
+  "name": "Tencent: Hy4 preview",
+  "last_seen": "2026-12-09",
+  "ctx": 1048576,
+  "pin": "8.34e-07",
+  "pout": "2.501e-06",
+  "pcr": "4.2e-08",
   "pcw": null,
   "iq": null,
   "ci": null
