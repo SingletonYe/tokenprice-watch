@@ -768,6 +768,18 @@
   "ci": null
  },
  {
+  "id": "openai/gpt-5-image",
+  "name": "OpenAI: GPT-5 Image",
+  "last_seen": "2026-12-11",
+  "ctx": 400000,
+  "pin": "1e-05",
+  "pout": "1e-05",
+  "pcr": "1.25e-06",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
   "id": "openai/gpt-5-image-mini",
   "name": "OpenAI: GPT-5 Image Mini",
   "last_seen": "2026-12-01",
@@ -775,6 +787,66 @@
   "pin": "2.5e-06",
   "pout": "2e-06",
   "pcr": "2.5e-07",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "openai/gpt-5-mini:batch",
+  "name": "OpenAI: GPT-5 Mini (batch)",
+  "last_seen": "2026-12-11",
+  "ctx": 400000,
+  "pin": "1.25e-07",
+  "pout": "1e-06",
+  "pcr": "1.25e-08",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "openai/gpt-5-nano:batch",
+  "name": "OpenAI: GPT-5 Nano (batch)",
+  "last_seen": "2026-12-11",
+  "ctx": 400000,
+  "pin": "2.5e-08",
+  "pout": "2e-07",
+  "pcr": "2.5e-09",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "openai/gpt-5-pro",
+  "name": "OpenAI: GPT-5 Pro",
+  "last_seen": "2026-12-11",
+  "ctx": 400000,
+  "pin": "1.5e-05",
+  "pout": "0.00012",
+  "pcr": null,
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "openai/gpt-5-pro:batch",
+  "name": "OpenAI: GPT-5 Pro (batch)",
+  "last_seen": "2026-12-11",
+  "ctx": 400000,
+  "pin": "7.5e-06",
+  "pout": "6e-05",
+  "pcr": null,
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "openai/gpt-5:batch",
+  "name": "OpenAI: GPT-5 (batch)",
+  "last_seen": "2026-12-11",
+  "ctx": 400000,
+  "pin": "6.25e-07",
+  "pout": "5e-06",
+  "pcr": "6.25e-08",
   "pcw": null,
   "iq": null,
   "ci": null
@@ -799,6 +871,18 @@
   "pin": "0.00015",
   "pout": "0.0006",
   "pcr": null,
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "openai/o3",
+  "name": "OpenAI: o3",
+  "last_seen": "2026-12-11",
+  "ctx": 200000,
+  "pin": "2e-06",
+  "pout": "8e-06",
+  "pcr": "5e-07",
   "pcw": null,
   "iq": null,
   "ci": null
@@ -835,6 +919,30 @@
   "pin": "5.5e-07",
   "pout": "2.2e-06",
   "pcr": "2.75e-07",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "openai/o3-pro",
+  "name": "OpenAI: o3 Pro",
+  "last_seen": "2026-12-11",
+  "ctx": 200000,
+  "pin": "2e-05",
+  "pout": "8e-05",
+  "pcr": null,
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "openai/o3:batch",
+  "name": "OpenAI: o3 (batch)",
+  "last_seen": "2026-12-11",
+  "ctx": 200000,
+  "pin": "1e-06",
+  "pout": "4e-06",
+  "pcr": null,
   "pcw": null,
   "iq": null,
   "ci": null
@@ -1075,6 +1183,18 @@
   "pin": "1.4e-07",
   "pout": "5.7e-07",
   "pcr": null,
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "tencent/hy3",
+  "name": "Tencent: Hy3",
+  "last_seen": "2026-12-11",
+  "ctx": 262144,
+  "pin": "1.32e-07",
+  "pout": "5.28e-07",
+  "pcr": "3.3e-08",
   "pcw": null,
   "iq": null,
   "ci": null

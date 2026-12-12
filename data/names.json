@@ -363,6 +363,8 @@
  "openai/gpt-6.2-sol-pro": "OpenAI: GPT-6.2 Sol Pro",
  "openai/gpt-6.2-sol-pro:batch": "OpenAI: GPT-6.2 Sol Pro (batch)",
  "openai/gpt-6.2-sol:batch": "OpenAI: GPT-6.2 Sol (batch)",
+ "openai/gpt-6.3-astra": "OpenAI: GPT-6.3 Astra",
+ "openai/gpt-6.3-astra:batch": "OpenAI: GPT-6.3 Astra (batch)",
  "openai/gpt-audio": "OpenAI: GPT Audio",
  "openai/gpt-audio-mini": "OpenAI: GPT Audio Mini",
  "openai/gpt-chat-latest": "OpenAI: GPT Chat Latest",

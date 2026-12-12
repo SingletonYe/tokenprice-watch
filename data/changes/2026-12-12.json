@@ -1,0 +1,516 @@
+{
+ "date": "2026-12-12",
+ "added": [
+  {
+   "id": "openai/gpt-6.3-astra",
+   "name": "OpenAI: GPT-6.3 Astra"
+  },
+  {
+   "id": "openai/gpt-6.3-astra:batch",
+   "name": "OpenAI: GPT-6.3 Astra (batch)"
+  }
+ ],
+ "removed": [
+  {
+   "id": "openai/gpt-5-image",
+   "name": "OpenAI: GPT-5 Image"
+  },
+  {
+   "id": "openai/gpt-5-mini:batch",
+   "name": "OpenAI: GPT-5 Mini (batch)"
+  },
+  {
+   "id": "openai/gpt-5-nano:batch",
+   "name": "OpenAI: GPT-5 Nano (batch)"
+  },
+  {
+   "id": "openai/gpt-5-pro",
+   "name": "OpenAI: GPT-5 Pro"
+  },
+  {
+   "id": "openai/gpt-5-pro:batch",
+   "name": "OpenAI: GPT-5 Pro (batch)"
+  },
+  {
+   "id": "openai/gpt-5:batch",
+   "name": "OpenAI: GPT-5 (batch)"
+  },
+  {
+   "id": "openai/o3",
+   "name": "OpenAI: o3"
+  },
+  {
+   "id": "openai/o3-pro",
+   "name": "OpenAI: o3 Pro"
+  },
+  {
+   "id": "openai/o3:batch",
+   "name": "OpenAI: o3 (batch)"
+  },
+  {
+   "id": "tencent/hy3",
+   "name": "Tencent: Hy3"
+  }
+ ],
+ "price_changes": [
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pin",
+   "from": "3.7025e-07",
+   "to": "2.5871e-07",
+   "pct": -30.1,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pout",
+   "from": "1.5721e-06",
+   "to": "1.5791e-06",
+   "pct": 0.4,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "name": "DeepSeek: DeepSeek V4.1 Flash",
+   "field": "pin",
+   "from": "4.98e-08",
+   "to": "5e-08",
+   "pct": 0.4,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "name": "DeepSeek: DeepSeek V4.1 Flash",
+   "field": "pout",
+   "from": "1.992e-07",
+   "to": "4.8e-07",
+   "pct": 141.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "name": "DeepSeek: DeepSeek V4.1 Flash",
+   "field": "pcr",
+   "from": "9.96e-10",
+   "to": "1.8e-08",
+   "pct": 1707.2,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "field": "pin",
+   "from": "4.5e-08",
+   "to": "1.5e-07",
+   "pct": 233.3,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "field": "pout",
+   "from": "2.5e-07",
+   "to": "6e-07",
+   "pct": 140.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "field": "pcr",
+   "from": "2.5e-09",
+   "to": "3e-09",
+   "pct": 20.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "field": "pin",
+   "from": "3.2878e-08",
+   "to": "6.75e-08",
+   "pct": 105.3,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "field": "pout",
+   "from": "1.20553e-07",
+   "to": "2.025e-07",
+   "pct": 68.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "field": "pcr",
+   "from": "9.225e-09",
+   "to": "3.375e-08",
+   "pct": 265.9,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it:tee",
+   "name": "Google: Gemma 4 26B A4B  (TEE)",
+   "field": "pin",
+   "from": "4.33e-08",
+   "to": "3.2e-08",
+   "pct": -26.1,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it:tee",
+   "name": "Google: Gemma 4 26B A4B  (TEE)",
+   "field": "pout",
+   "from": "1.59e-07",
+   "to": "1.17e-07",
+   "pct": -26.4,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it:tee",
+   "name": "Google: Gemma 4 26B A4B  (TEE)",
+   "field": "pcr",
+   "from": "1.1691e-08",
+   "to": "8.64e-09",
+   "pct": -26.1,
+   "direction": "down"
+  },
+  {
+   "id": "moonshotai/kimi-k2.6",
+   "name": "MoonshotAI: Kimi K2.6",
+   "field": "pin",
+   "from": "9.5e-07",
+   "to": "6.5e-07",
+   "pct": -31.6,
+   "direction": "down"
+  },
+  {
+   "id": "moonshotai/kimi-k2.6",
+   "name": "MoonshotAI: Kimi K2.6",
+   "field": "pout",
+   "from": "4e-06",
+   "to": "3.41e-06",
+   "pct": -14.7,
+   "direction": "down"
+  },
+  {
+   "id": "moonshotai/kimi-k2.6",
+   "name": "MoonshotAI: Kimi K2.6",
+   "field": "pcr",
+   "from": "1.6e-07",
+   "to": "1.5e-07",
+   "pct": -6.3,
+   "direction": "down"
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "name": "NVIDIA: Nemotron 3.5 Lightning",
+   "field": "pin",
+   "from": "2.5e-08",
+   "to": "5e-08",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "name": "NVIDIA: Nemotron 3.5 Lightning",
+   "field": "pout",
+   "from": "1e-07",
+   "to": "1.6e-07",
+   "pct": 60.0,
+   "direction": "up"
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "name": "NVIDIA: Nemotron 3.5 Lightning",
+   "field": "pcr",
+   "from": "5e-09",
+   "to": "1e-08",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "openai/gpt-5-mini",
+   "name": "OpenAI: GPT-5 Mini",
+   "field": "pcr",
+   "from": "2.5e-08",
+   "to": "3e-08",
+   "pct": 20.0,
+   "direction": "up"
+  },
+  {
+   "id": "openai/gpt-5-nano",
+   "name": "OpenAI: GPT-5 Nano",
+   "field": "pcr",
+   "from": "5e-09",
+   "to": "1e-08",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.5-27b:tee",
+   "name": "Qwen: Qwen3.5-27B (TEE)",
+   "field": "pcr",
+   "from": "1.8e-08",
+   "to": "4.5e-08",
+   "pct": 150.0,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pin",
+   "from": "8.1e-08",
+   "to": "8.5e-08",
+   "pct": 4.9,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pout",
+   "from": "1.19e-07",
+   "to": "1.25e-07",
+   "pct": 5.0,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pcr",
+   "from": "7.3e-08",
+   "to": "7.65e-08",
+   "pct": 4.8,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "field": "pin",
+   "from": "1.2e-07",
+   "to": "1.16e-07",
+   "pct": -3.3,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "field": "pout",
+   "from": "9e-07",
+   "to": "8.69e-07",
+   "pct": -3.4,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "field": "pcr",
+   "from": "1.08e-07",
+   "to": "1.04e-07",
+   "pct": -3.7,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.8-27b",
+   "name": "Qwen: Qwen3.8 27B",
+   "field": "pin",
+   "from": "6e-08",
+   "to": "4e-08",
+   "pct": -33.3,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.8-27b",
+   "name": "Qwen: Qwen3.8 27B",
+   "field": "pout",
+   "from": "1.96e-06",
+   "to": "1.35e-06",
+   "pct": -31.1,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.8-27b",
+   "name": "Qwen: Qwen3.8 27B",
+   "field": "pcr",
+   "from": "5.9e-08",
+   "to": "1.8e-08",
+   "pct": -69.5,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.8-27b:tee",
+   "name": "Qwen: Qwen3.8 27B (TEE)",
+   "field": "pin",
+   "from": "3.4e-08",
+   "to": "6e-08",
+   "pct": 76.5,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.8-flash",
+   "name": "Qwen: Qwen3.8 Flash",
+   "field": "pin",
+   "from": "1.13e-07",
+   "to": "1.5e-07",
+   "pct": 32.7,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.8-flash",
+   "name": "Qwen: Qwen3.8 Flash",
+   "field": "pout",
+   "from": "3.82e-07",
+   "to": "4.7e-07",
+   "pct": 23.0,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.8-flash",
+   "name": "Qwen: Qwen3.8 Flash",
+   "field": "pcr",
+   "from": "1.4e-08",
+   "to": "1.6e-08",
+   "pct": 14.3,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.8-flash",
+   "name": "Qwen: Qwen3.8 Flash",
+   "field": "pcw",
+   "from": "1.77e-07",
+   "to": "2e-07",
+   "pct": 13.0,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.8-max-0902",
+   "name": "Qwen: Qwen3.8 Max (0902)",
+   "field": "pcw",
+   "from": null,
+   "to": "2.5e-06",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "thinkingmachines/inkling",
+   "name": "Thinking Machines: Inkling",
+   "field": "pin",
+   "from": "1.25e-06",
+   "to": "1.2e-06",
+   "pct": -4.0,
+   "direction": "down"
+  },
+  {
+   "id": "thinkingmachines/inkling",
+   "name": "Thinking Machines: Inkling",
+   "field": "pout",
+   "from": "5.0625e-06",
+   "to": "5e-06",
+   "pct": -1.2,
+   "direction": "down"
+  },
+  {
+   "id": "thinkingmachines/inkling",
+   "name": "Thinking Machines: Inkling",
+   "field": "pcr",
+   "from": "2.125e-07",
+   "to": "2.7e-07",
+   "pct": 27.1,
+   "direction": "up"
+  },
+  {
+   "id": "thinkingmachines/inkling-2-mini:tee",
+   "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+   "field": "pcr",
+   "from": "6.989e-09",
+   "to": "1.13993e-08",
+   "pct": 63.1,
+   "direction": "up"
+  },
+  {
+   "id": "thinkingmachines/inkling-2-small",
+   "name": "Thinking Machines: Inkling 2 Small",
+   "field": "pin",
+   "from": "1.5e-07",
+   "to": "3e-07",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "thinkingmachines/inkling-2-small",
+   "name": "Thinking Machines: Inkling 2 Small",
+   "field": "pout",
+   "from": "5e-07",
+   "to": "1e-06",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-5.1:tee",
+   "name": "Z.ai: GLM 5.1 (TEE)",
+   "field": "pcr",
+   "from": "1.41e-07",
+   "to": "1.7014e-07",
+   "pct": 20.7,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-5.3-flash",
+   "name": "Z.ai: GLM 5.3 Flash",
+   "field": "pin",
+   "from": "1.05e-07",
+   "to": "7.4e-08",
+   "pct": -29.5,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-5.3-flash",
+   "name": "Z.ai: GLM 5.3 Flash",
+   "field": "pout",
+   "from": "3.4e-07",
+   "to": "2.4e-07",
+   "pct": -29.4,
+   "direction": "down"
+  },
+  {
+   "id": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "field": "pin",
+   "from": "1.386e-07",
+   "to": "5.4912e-07",
+   "pct": 296.2,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "field": "pout",
+   "from": "4.158e-07",
+   "to": "1.64736e-06",
+   "pct": 296.2,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "field": "pcr",
+   "from": "4.41e-09",
+   "to": "1.7472e-08",
+   "pct": 296.2,
+   "direction": "up"
+  }
+ ],
+ "counts": {
+  "models": 466,
+  "added": 2,
+  "removed": 10,
+  "price_changes": 50,
+  "drops": 17,
+  "hikes": 33
+ },
+ "baseline": "2026-12-11"
+}
