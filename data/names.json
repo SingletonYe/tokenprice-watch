@@ -84,6 +84,7 @@
  "deepseek/deepseek-v4.1-flash-1017": "DeepSeek: DeepSeek V4.1 Flash 1017",
  "deepseek/deepseek-v4.1-flash-1017:batch": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
  "deepseek/deepseek-v4.1-flash-1017:tee": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+ "deepseek/deepseek-v4.1-flash-1214": "DeepSeek: DeepSeek V4.1 Flash 1214",
  "deepseek/deepseek-v4.1-flash:batch": "DeepSeek: DeepSeek V4.1 Flash (batch)",
  "dots-studio/dots-3-note-preview:free": "Dots Studio: Dots3-Note Preview (free)",
  "elorian/glimpse": "Elorian: Glimpse",
@@ -554,6 +555,7 @@
  "z-ai/glm-5.3-flashx-legal": "Z.ai: GLM 5.3 FlashX Legal",
  "z-ai/glm-5.3-prime": "Z.ai: GLM 5.3 Prime",
  "z-ai/glm-5.3:batch": "Z.ai: GLM 5.3 (batch)",
+ "z-ai/glm-5.3:free": "Z.ai: GLM 5.3 (free)",
  "z-ai/glm-5.4": "Z.ai: GLM 5.4",
  "z-ai/glm-5v-turbo": "Z.ai: GLM 5V Turbo",
  "~anthropic/claude-fable-latest": "Anthropic: Claude Fable Latest",
@@ -581,5 +583,6 @@
  "~x-ai/grok-latest": "xAI: Grok Latest",
  "~z-ai/glm-flash-latest": "Z.ai: GLM Flash Latest",
  "~z-ai/glm-flash-latest:tee": "Z.ai: GLM Flash Latest (TEE)",
- "~z-ai/glm-latest": "Z.ai: GLM Latest"
+ "~z-ai/glm-latest": "Z.ai: GLM Latest",
+ "~z-ai/glm-latest:free": "Z.ai: GLM Latest (free)"
 }
