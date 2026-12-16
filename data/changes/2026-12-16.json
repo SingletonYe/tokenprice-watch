@@ -1,0 +1,528 @@
+{
+ "date": "2026-12-16",
+ "added": [
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)"
+  },
+  {
+   "id": "google/lyria-4",
+   "name": "Google: Lyria 4"
+  },
+  {
+   "id": "juice/juice-1",
+   "name": "MagicPath: Juice 1"
+  },
+  {
+   "id": "qwen/qwen3.8-flash-next",
+   "name": "Qwen: Qwen3.8 Flash Next"
+  },
+  {
+   "id": "scaledown/toolcall-fast:free",
+   "name": "ScaleDown: Toolcall Fast (free)"
+  }
+ ],
+ "removed": [
+  {
+   "id": "inclusionai/ling-3.0-flash-vl",
+   "name": "inclusionAI: Ling 3.0 Flash VL"
+  }
+ ],
+ "price_changes": [
+  {
+   "id": "deepseek/deepseek-chat",
+   "name": "DeepSeek: DeepSeek V3",
+   "field": "pin",
+   "from": "3.2e-07",
+   "to": "2.574e-07",
+   "pct": -19.6,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-chat",
+   "name": "DeepSeek: DeepSeek V3",
+   "field": "pout",
+   "from": "8.9e-07",
+   "to": "1.0287e-06",
+   "pct": 15.6,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pin",
+   "from": "7.0825e-07",
+   "to": "5.6122e-07",
+   "pct": -20.8,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pout",
+   "from": "1.5013e-06",
+   "to": "1.5451e-06",
+   "pct": 2.9,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pcr",
+   "from": "3e-07",
+   "to": "2.2e-07",
+   "pct": -26.7,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "field": "pin",
+   "from": "5.5e-07",
+   "to": "1.32e-06",
+   "pct": 140.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "field": "pout",
+   "from": "2e-06",
+   "to": "3.96e-06",
+   "pct": 98.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "field": "pcr",
+   "from": "3e-07",
+   "to": "4.4e-08",
+   "pct": -85.3,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "field": "pin",
+   "from": "1e-07",
+   "to": "3e-07",
+   "pct": 200.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "field": "pout",
+   "from": "4e-07",
+   "to": "1.2e-06",
+   "pct": 200.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "field": "pcr",
+   "from": "2e-09",
+   "to": "6e-09",
+   "pct": 200.0,
+   "direction": "up"
+  },
+  {
+   "id": "inclusionai/ling-3.1-flash",
+   "name": "inclusionAI: Ling 3.1 Flash",
+   "field": "pin",
+   "from": "3e-07",
+   "to": "7.5e-08",
+   "pct": -75.0,
+   "direction": "down"
+  },
+  {
+   "id": "inclusionai/ling-3.1-flash",
+   "name": "inclusionAI: Ling 3.1 Flash",
+   "field": "pout",
+   "from": "9e-07",
+   "to": "2.25e-07",
+   "pct": -75.0,
+   "direction": "down"
+  },
+  {
+   "id": "inclusionai/ling-3.1-flash",
+   "name": "inclusionAI: Ling 3.1 Flash",
+   "field": "pcr",
+   "from": "6e-08",
+   "to": "1.5e-08",
+   "pct": -75.0,
+   "direction": "down"
+  },
+  {
+   "id": "meta/muse-ember",
+   "name": "Meta: Muse Ember",
+   "field": "pcw",
+   "from": "1.25e-07",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "moonshotai/kimi-k3",
+   "name": "MoonshotAI: Kimi K3",
+   "field": "pin",
+   "from": "1.5e-06",
+   "to": "1.92e-07",
+   "pct": -87.2,
+   "direction": "down"
+  },
+  {
+   "id": "moonshotai/kimi-k3",
+   "name": "MoonshotAI: Kimi K3",
+   "field": "pout",
+   "from": "7.5e-06",
+   "to": "1.59e-05",
+   "pct": 112.0,
+   "direction": "up"
+  },
+  {
+   "id": "moonshotai/kimi-k3",
+   "name": "MoonshotAI: Kimi K3",
+   "field": "pcr",
+   "from": "1.5e-07",
+   "to": "1.82e-07",
+   "pct": 21.3,
+   "direction": "up"
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "name": "NVIDIA: Nemotron 3 Ultra",
+   "field": "pin",
+   "from": "3e-07",
+   "to": "5e-07",
+   "pct": 66.7,
+   "direction": "up"
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "name": "NVIDIA: Nemotron 3 Ultra",
+   "field": "pout",
+   "from": "1.2e-06",
+   "to": "2.2e-06",
+   "pct": 83.3,
+   "direction": "up"
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "name": "NVIDIA: Nemotron 3 Ultra",
+   "field": "pcr",
+   "from": "6e-08",
+   "to": "1e-07",
+   "pct": 66.7,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.5-35b-a3b",
+   "name": "Qwen: Qwen3.5-35B-A3B",
+   "field": "pin",
+   "from": "1.4e-07",
+   "to": "1.5e-07",
+   "pct": 7.1,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pin",
+   "from": "8.5e-08",
+   "to": "7.1e-08",
+   "pct": -16.5,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pout",
+   "from": "1.25e-07",
+   "to": "1.04e-07",
+   "pct": -16.8,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pcr",
+   "from": "7.65e-08",
+   "to": "6.4e-08",
+   "pct": -16.3,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "field": "pin",
+   "from": "1.2e-07",
+   "to": "1.17e-07",
+   "pct": -2.5,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "field": "pout",
+   "from": "9e-07",
+   "to": "8.78e-07",
+   "pct": -2.4,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "field": "pcr",
+   "from": "1.08e-07",
+   "to": "1.05e-07",
+   "pct": -2.8,
+   "direction": "down"
+  },
+  {
+   "id": "thinkingmachines/inkling-2-small",
+   "name": "Thinking Machines: Inkling 2 Small",
+   "field": "pin",
+   "from": "3e-07",
+   "to": "1.5e-07",
+   "pct": -50.0,
+   "direction": "down"
+  },
+  {
+   "id": "thinkingmachines/inkling-2-small",
+   "name": "Thinking Machines: Inkling 2 Small",
+   "field": "pout",
+   "from": "1e-06",
+   "to": "5e-07",
+   "pct": -50.0,
+   "direction": "down"
+  },
+  {
+   "id": "upstage/solar-mini-4-5",
+   "name": "Upstage: Solar Mini 4.5",
+   "field": "pin",
+   "from": "1e-08",
+   "to": "3e-08",
+   "pct": 200.0,
+   "direction": "up"
+  },
+  {
+   "id": "upstage/solar-mini-4-5",
+   "name": "Upstage: Solar Mini 4.5",
+   "field": "pout",
+   "from": "4e-08",
+   "to": "1.2e-07",
+   "pct": 200.0,
+   "direction": "up"
+  },
+  {
+   "id": "upstage/solar-mini-4-5",
+   "name": "Upstage: Solar Mini 4.5",
+   "field": "pcr",
+   "from": "1e-09",
+   "to": "3e-09",
+   "pct": 200.0,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-4.7",
+   "name": "Z.ai: GLM 4.7",
+   "field": "pin",
+   "from": "6e-07",
+   "to": "4e-07",
+   "pct": -33.3,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-4.7",
+   "name": "Z.ai: GLM 4.7",
+   "field": "pout",
+   "from": "2.2e-06",
+   "to": "1.75e-06",
+   "pct": -20.5,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-4.7",
+   "name": "Z.ai: GLM 4.7",
+   "field": "pcr",
+   "from": "1.1e-07",
+   "to": "8e-08",
+   "pct": -27.3,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-5.1",
+   "name": "Z.ai: GLM 5.1",
+   "field": "pin",
+   "from": "1.4e-06",
+   "to": "9.394e-07",
+   "pct": -32.9,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-5.1",
+   "name": "Z.ai: GLM 5.1",
+   "field": "pout",
+   "from": "4.4e-06",
+   "to": "2.9524e-06",
+   "pct": -32.9,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-5.1",
+   "name": "Z.ai: GLM 5.1",
+   "field": "pcr",
+   "from": "2.6e-07",
+   "to": "1.7446e-07",
+   "pct": -32.9,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-5.3-flash",
+   "name": "Z.ai: GLM 5.3 Flash",
+   "field": "pin",
+   "from": "4.2e-08",
+   "to": "7.4e-08",
+   "pct": 76.2,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-5.3-flash",
+   "name": "Z.ai: GLM 5.3 Flash",
+   "field": "pout",
+   "from": "1.84e-07",
+   "to": "2.4e-07",
+   "pct": 30.4,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-5.3-flash",
+   "name": "Z.ai: GLM 5.3 Flash",
+   "field": "pcr",
+   "from": "4.1e-08",
+   "to": "2e-08",
+   "pct": -51.2,
+   "direction": "down"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "field": "pin",
+   "from": "1e-07",
+   "to": "3e-07",
+   "pct": 200.0,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "field": "pout",
+   "from": "4e-07",
+   "to": "1.2e-06",
+   "pct": 200.0,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "field": "pcr",
+   "from": "2e-09",
+   "to": "6e-09",
+   "pct": 200.0,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "field": "pin",
+   "from": "5.5e-07",
+   "to": "1.32e-06",
+   "pct": 140.0,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "field": "pout",
+   "from": "2e-06",
+   "to": "3.96e-06",
+   "pct": 98.0,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "field": "pcr",
+   "from": "3e-07",
+   "to": "4.4e-08",
+   "pct": -85.3,
+   "direction": "down"
+  },
+  {
+   "id": "~moonshotai/kimi-latest",
+   "name": "MoonshotAI: Kimi Latest",
+   "field": "pin",
+   "from": "1.5e-06",
+   "to": "1.92e-07",
+   "pct": -87.2,
+   "direction": "down"
+  },
+  {
+   "id": "~moonshotai/kimi-latest",
+   "name": "MoonshotAI: Kimi Latest",
+   "field": "pout",
+   "from": "7.5e-06",
+   "to": "1.59e-05",
+   "pct": 112.0,
+   "direction": "up"
+  },
+  {
+   "id": "~moonshotai/kimi-latest",
+   "name": "MoonshotAI: Kimi Latest",
+   "field": "pcr",
+   "from": "1.5e-07",
+   "to": "1.82e-07",
+   "pct": 21.3,
+   "direction": "up"
+  },
+  {
+   "id": "~z-ai/glm-flash-latest",
+   "name": "Z.ai: GLM Flash Latest",
+   "field": "pin",
+   "from": "4.2e-08",
+   "to": "7.4e-08",
+   "pct": 76.2,
+   "direction": "up"
+  },
+  {
+   "id": "~z-ai/glm-flash-latest",
+   "name": "Z.ai: GLM Flash Latest",
+   "field": "pout",
+   "from": "1.84e-07",
+   "to": "2.4e-07",
+   "pct": 30.4,
+   "direction": "up"
+  },
+  {
+   "id": "~z-ai/glm-flash-latest",
+   "name": "Z.ai: GLM Flash Latest",
+   "field": "pcr",
+   "from": "4.1e-08",
+   "to": "2e-08",
+   "pct": -51.2,
+   "direction": "down"
+  }
+ ],
+ "counts": {
+  "models": 473,
+  "added": 5,
+  "removed": 1,
+  "price_changes": 54,
+  "drops": 26,
+  "hikes": 28
+ },
+ "baseline": "2026-12-15"
+}

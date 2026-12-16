@@ -240,6 +240,18 @@
   "ci": null
  },
  {
+  "id": "inclusionai/ling-3.0-flash-vl",
+  "name": "inclusionAI: Ling 3.0 Flash VL",
+  "last_seen": "2026-12-15",
+  "ctx": 131072,
+  "pin": "6e-08",
+  "pout": "1.8e-07",
+  "pcr": "1.2e-08",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
   "id": "inclusionai/ling-3.0-tiny",
   "name": "inclusionAI: Ling 3.0 Tiny",
   "last_seen": "2026-11-29",
