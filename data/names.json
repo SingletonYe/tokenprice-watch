@@ -182,6 +182,7 @@
  "meta-llama/llama-4-scout": "Meta: Llama 4 Scout",
  "meta-llama/llama-guard-4-12b": "Meta: Llama Guard 4 12B",
  "meta/muse-ember": "Meta: Muse Ember",
+ "meta/muse-ember-1.1": "Meta: Muse Ember 1.1",
  "meta/muse-ember-1.1:free": "Meta: Muse Ember 1.1 (free)",
  "meta/muse-glimmer-30b": "Meta: Muse Glimmer 30B",
  "meta/muse-glimmer-30b:batch": "Meta: Muse Glimmer 30B (batch)",
