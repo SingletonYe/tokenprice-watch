@@ -1452,6 +1452,42 @@
   "ci": null
  },
  {
+  "id": "z-ai/glm-4.5",
+  "name": "Z.ai: GLM 4.5",
+  "last_seen": "2026-12-18",
+  "ctx": 131072,
+  "pin": "6e-07",
+  "pout": "2.2e-06",
+  "pcr": "1.1e-07",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "z-ai/glm-4.5v",
+  "name": "Z.ai: GLM 4.5V",
+  "last_seen": "2026-12-18",
+  "ctx": 65536,
+  "pin": "6e-07",
+  "pout": "1.8e-06",
+  "pcr": "1.1e-07",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "z-ai/glm-5-turbo",
+  "name": "Z.ai: GLM 5 Turbo",
+  "last_seen": "2026-12-18",
+  "ctx": 202752,
+  "pin": "1.2e-06",
+  "pout": "4e-06",
+  "pcr": "2.4e-07",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
   "id": "z-ai/glm-5.2:batch",
   "name": "Z.ai: GLM 5.2 (batch)",
   "last_seen": "2026-11-29",
@@ -1472,6 +1508,18 @@
   "pout": "1.75e-06",
   "pcr": "5.5e-08",
   "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "~google/gemini-hydrogen-latest",
+  "name": "Google: Gemini Hydrogen Latest",
+  "last_seen": "2026-12-18",
+  "ctx": 1048576,
+  "pin": "1.5e-06",
+  "pout": "7.5e-06",
+  "pcr": "7.5e-08",
+  "pcw": "8.333333333e-08",
   "iq": null,
   "ci": null
  }

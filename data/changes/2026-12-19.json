@@ -1,0 +1,672 @@
+{
+ "date": "2026-12-19",
+ "added": [
+  {
+   "id": "amazon/ergo-1.0:batch",
+   "name": "Amazon Ergo (batch)"
+  },
+  {
+   "id": "google/gemini-helium",
+   "name": "Google: Gemini Helium"
+  },
+  {
+   "id": "google/gemini-helium:batch",
+   "name": "Google: Gemini Helium (batch)"
+  },
+  {
+   "id": "meta/muse-glimmer-1.5",
+   "name": "Meta: Muse Glimmer 1.5"
+  },
+  {
+   "id": "moonshotai/kimi-k3:tee",
+   "name": "MoonshotAI: Kimi K3 (TEE)"
+  },
+  {
+   "id": "nex-agi/nex-ic",
+   "name": "Nex AGI: Nex-IC"
+  },
+  {
+   "id": "prime-intellect/intellect-4",
+   "name": "Prime Intellect: INTELLECT-4"
+  },
+  {
+   "id": "prime-intellect/intellect-4:free",
+   "name": "Prime Intellect: INTELLECT-4 (free)"
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b:batch",
+   "name": "Qwen: Qwen4 35B A3B (batch)"
+  },
+  {
+   "id": "~google/gemini-helium-latest",
+   "name": "Google: Gemini Helium Latest"
+  },
+  {
+   "id": "~moonshotai/kimi-latest:tee",
+   "name": "MoonshotAI: Kimi Latest (TEE)"
+  }
+ ],
+ "removed": [
+  {
+   "id": "z-ai/glm-4.5",
+   "name": "Z.ai: GLM 4.5"
+  },
+  {
+   "id": "z-ai/glm-4.5v",
+   "name": "Z.ai: GLM 4.5V"
+  },
+  {
+   "id": "z-ai/glm-5-turbo",
+   "name": "Z.ai: GLM 5 Turbo"
+  },
+  {
+   "id": "~google/gemini-hydrogen-latest",
+   "name": "Google: Gemini Hydrogen Latest"
+  }
+ ],
+ "price_changes": [
+  {
+   "id": "deepseek/deepseek-chat",
+   "name": "DeepSeek: DeepSeek V3",
+   "field": "pin",
+   "from": "3.2e-07",
+   "to": "2.574e-07",
+   "pct": -19.6,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-chat",
+   "name": "DeepSeek: DeepSeek V3",
+   "field": "pout",
+   "from": "8.9e-07",
+   "to": "1.0287e-06",
+   "pct": 15.6,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pin",
+   "from": "8.88188e-07",
+   "to": "8.81228e-07",
+   "pct": -0.8,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "field": "pin",
+   "from": "3.4e-08",
+   "to": "1.5e-07",
+   "pct": 341.2,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "field": "pout",
+   "from": "5.5e-07",
+   "to": "6e-07",
+   "pct": 9.1,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "field": "pcr",
+   "from": "1.35e-08",
+   "to": "3e-09",
+   "pct": -77.8,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+   "field": "pin",
+   "from": "6e-07",
+   "to": "5.5e-07",
+   "pct": -8.3,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+   "field": "pout",
+   "from": "1.45e-06",
+   "to": "1.4e-06",
+   "pct": -3.4,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+   "field": "pcr",
+   "from": "1e-08",
+   "to": "7.7e-08",
+   "pct": 670.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-4-argon",
+   "name": "Google: Gemini 4 Argon",
+   "field": "pcw",
+   "from": "3.75e-07",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-4-argon:batch",
+   "name": "Google: Gemini 4 Argon (batch)",
+   "field": "pcw",
+   "from": "3.75e-07",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-4-carbon",
+   "name": "Google: Gemini 4 Carbon",
+   "field": "pcw",
+   "from": "3.75e-07",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-4-carbon:batch",
+   "name": "Google: Gemini 4 Carbon (batch)",
+   "field": "pcw",
+   "from": "3.75e-07",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "name": "Google: Gemini 4 Hydrogen",
+   "field": "pcw",
+   "from": "8.333333333e-08",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-4-hydrogen:batch",
+   "name": "Google: Gemini 4 Hydrogen (batch)",
+   "field": "pcw",
+   "from": "8.333333333e-08",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "name": "Google: Gemini 4 Neon",
+   "field": "pcw",
+   "from": "8.333333333e-08",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-4-neon:batch",
+   "name": "Google: Gemini 4 Neon (batch)",
+   "field": "pcw",
+   "from": "8.333333333e-08",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "field": "pin",
+   "from": "3.2878e-08",
+   "to": "5.625e-08",
+   "pct": 71.1,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "field": "pout",
+   "from": "1.20553e-07",
+   "to": "1.6875e-07",
+   "pct": 40.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "field": "pcr",
+   "from": "9.225e-09",
+   "to": "2.8125e-08",
+   "pct": 204.9,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it:tee",
+   "name": "Google: Gemma 4 26B A4B  (TEE)",
+   "field": "pin",
+   "from": "4e-08",
+   "to": "3.2e-08",
+   "pct": -20.0,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it:tee",
+   "name": "Google: Gemma 4 26B A4B  (TEE)",
+   "field": "pout",
+   "from": "1.46e-07",
+   "to": "1.17e-07",
+   "pct": -19.9,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it:tee",
+   "name": "Google: Gemma 4 26B A4B  (TEE)",
+   "field": "pcr",
+   "from": "1.08e-08",
+   "to": "8.64e-09",
+   "pct": -20.0,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-31b-it:tee",
+   "name": "Google: Gemma 4 31B (TEE)",
+   "field": "pin",
+   "from": "1.2e-07",
+   "to": "9.6e-08",
+   "pct": -20.0,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-31b-it:tee",
+   "name": "Google: Gemma 4 31B (TEE)",
+   "field": "pout",
+   "from": "3.7e-07",
+   "to": "2.96e-07",
+   "pct": -20.0,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-31b-it:tee",
+   "name": "Google: Gemma 4 31B (TEE)",
+   "field": "pcr",
+   "from": "7.08e-08",
+   "to": "5.664e-08",
+   "pct": -20.0,
+   "direction": "down"
+  },
+  {
+   "id": "meta/muse-glimmer-30b",
+   "name": "Meta: Muse Glimmer 30B",
+   "field": "pin",
+   "from": "1.3e-07",
+   "to": "3e-07",
+   "pct": 130.8,
+   "direction": "up"
+  },
+  {
+   "id": "meta/muse-glimmer-30b",
+   "name": "Meta: Muse Glimmer 30B",
+   "field": "pout",
+   "from": "9e-07",
+   "to": "1.2e-06",
+   "pct": 33.3,
+   "direction": "up"
+  },
+  {
+   "id": "meta/muse-glimmer-30b",
+   "name": "Meta: Muse Glimmer 30B",
+   "field": "pcr",
+   "from": "2e-08",
+   "to": "4e-08",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "name": "NVIDIA: Nemotron 3.5 Lightning",
+   "field": "pin",
+   "from": "3e-08",
+   "to": "2e-08",
+   "pct": -33.3,
+   "direction": "down"
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "name": "NVIDIA: Nemotron 3.5 Lightning",
+   "field": "pout",
+   "from": "1.5e-07",
+   "to": "9.6e-08",
+   "pct": -36.0,
+   "direction": "down"
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning",
+   "name": "NVIDIA: Nemotron 3.5 Lightning",
+   "field": "pcr",
+   "from": "6e-09",
+   "to": "1e-08",
+   "pct": 66.7,
+   "direction": "up"
+  },
+  {
+   "id": "openai/gpt-oss-120b",
+   "name": "OpenAI: gpt-oss-120b",
+   "field": "pin",
+   "from": "9e-08",
+   "to": "3.7e-08",
+   "pct": -58.9,
+   "direction": "down"
+  },
+  {
+   "id": "openai/gpt-oss-120b",
+   "name": "OpenAI: gpt-oss-120b",
+   "field": "pout",
+   "from": "3.6e-07",
+   "to": "1.7e-07",
+   "pct": -52.8,
+   "direction": "down"
+  },
+  {
+   "id": "openai/gpt-oss-120b",
+   "name": "OpenAI: gpt-oss-120b",
+   "field": "pcr",
+   "from": null,
+   "to": "1.85e-08",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pin",
+   "from": "8.5e-08",
+   "to": "4.9e-08",
+   "pct": -42.4,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pout",
+   "from": "1.25e-07",
+   "to": "7.2e-08",
+   "pct": -42.4,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pcr",
+   "from": "7.65e-08",
+   "to": "4.4e-08",
+   "pct": -42.5,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.8-27b",
+   "name": "Qwen: Qwen3.8 27B",
+   "field": "pin",
+   "from": "4e-08",
+   "to": "6e-08",
+   "pct": 50.0,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.8-27b",
+   "name": "Qwen: Qwen3.8 27B",
+   "field": "pout",
+   "from": "1.35e-06",
+   "to": "1.96e-06",
+   "pct": 45.2,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.8-27b",
+   "name": "Qwen: Qwen3.8 27B",
+   "field": "pcr",
+   "from": "1.8e-08",
+   "to": "5.9e-08",
+   "pct": 227.8,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "name": "Qwen: Qwen4 35B A3B",
+   "field": "pin",
+   "from": "6e-08",
+   "to": "2e-08",
+   "pct": -66.7,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "name": "Qwen: Qwen4 35B A3B",
+   "field": "pout",
+   "from": "3.6e-07",
+   "to": "1.5e-07",
+   "pct": -58.3,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "name": "Qwen: Qwen4 35B A3B",
+   "field": "pcr",
+   "from": "3e-09",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b:tee",
+   "name": "Qwen: Qwen4 35B A3B (TEE)",
+   "field": "pin",
+   "from": "3.6e-08",
+   "to": "2.9e-08",
+   "pct": -19.4,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b:tee",
+   "name": "Qwen: Qwen4 35B A3B (TEE)",
+   "field": "pout",
+   "from": "2.2e-07",
+   "to": "1.75e-07",
+   "pct": -20.5,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b:tee",
+   "name": "Qwen: Qwen4 35B A3B (TEE)",
+   "field": "pcr",
+   "from": "1.8e-09",
+   "to": "1.45e-09",
+   "pct": -19.4,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-4.7",
+   "name": "Z.ai: GLM 4.7",
+   "field": "pin",
+   "from": "6e-07",
+   "to": "4e-07",
+   "pct": -33.3,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-4.7",
+   "name": "Z.ai: GLM 4.7",
+   "field": "pout",
+   "from": "2.2e-06",
+   "to": "1.75e-06",
+   "pct": -20.5,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-4.7",
+   "name": "Z.ai: GLM 4.7",
+   "field": "pcr",
+   "from": "1.1e-07",
+   "to": "8e-08",
+   "pct": -27.3,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-5",
+   "name": "Z.ai: GLM 5",
+   "field": "pin",
+   "from": "1e-06",
+   "to": "6e-07",
+   "pct": -40.0,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-5",
+   "name": "Z.ai: GLM 5",
+   "field": "pout",
+   "from": "3.2e-06",
+   "to": "1.92e-06",
+   "pct": -40.0,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-5",
+   "name": "Z.ai: GLM 5",
+   "field": "pcr",
+   "from": "2e-07",
+   "to": "1.2e-07",
+   "pct": -40.0,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-5.1",
+   "name": "Z.ai: GLM 5.1",
+   "field": "pin",
+   "from": "1.4e-06",
+   "to": "9.4e-07",
+   "pct": -32.9,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-5.1",
+   "name": "Z.ai: GLM 5.1",
+   "field": "pout",
+   "from": "4.4e-06",
+   "to": "2.95e-06",
+   "pct": -33.0,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-5.1",
+   "name": "Z.ai: GLM 5.1",
+   "field": "pcr",
+   "from": "2.6e-07",
+   "to": "1.7014e-07",
+   "pct": -34.6,
+   "direction": "down"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "field": "pin",
+   "from": "3.4e-08",
+   "to": "1.5e-07",
+   "pct": 341.2,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "field": "pout",
+   "from": "5.5e-07",
+   "to": "6e-07",
+   "pct": 9.1,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "field": "pcr",
+   "from": "1.35e-08",
+   "to": "3e-09",
+   "pct": -77.8,
+   "direction": "down"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest:tee",
+   "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+   "field": "pin",
+   "from": "6e-07",
+   "to": "5.5e-07",
+   "pct": -8.3,
+   "direction": "down"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest:tee",
+   "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+   "field": "pout",
+   "from": "1.45e-06",
+   "to": "1.4e-06",
+   "pct": -3.4,
+   "direction": "down"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest:tee",
+   "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+   "field": "pcr",
+   "from": "1e-08",
+   "to": "7.7e-08",
+   "pct": 670.0,
+   "direction": "up"
+  },
+  {
+   "id": "~google/gemini-carbon-latest",
+   "name": "Google: Gemini Carbon Latest",
+   "field": "pcw",
+   "from": "3.75e-07",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "~google/gemini-flash-latest",
+   "name": "Google: Gemini Flash Latest",
+   "field": "pcw",
+   "from": "8.333333333e-08",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "~google/gemini-neon-latest",
+   "name": "Google: Gemini Neon Latest",
+   "field": "pcw",
+   "from": "8.333333333e-08",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "~google/gemini-pro-latest",
+   "name": "Google: Gemini Pro Latest",
+   "field": "pcw",
+   "from": "3.75e-07",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  }
+ ],
+ "counts": {
+  "models": 479,
+  "added": 11,
+  "removed": 4,
+  "price_changes": 66,
+  "drops": 35,
+  "hikes": 31
+ },
+ "baseline": "2026-12-18"
+}
