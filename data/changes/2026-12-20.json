@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-20",
+ "added": [],
+ "removed": [],
+ "price_changes": [
+  {
+   "id": "amazon/ergo-1.0",
+   "name": "Amazon Ergo",
+   "field": "pin",
+   "from": "7.8e-07",
+   "to": "1e-06",
+   "pct": 28.2,
+   "direction": "up"
+  },
+  {
+   "id": "amazon/ergo-1.0",
+   "name": "Amazon Ergo",
+   "field": "pout",
+   "from": "2.34e-06",
+   "to": "3e-06",
+   "pct": 28.2,
+   "direction": "up"
+  },
+  {
+   "id": "amazon/ergo-1.0",
+   "name": "Amazon Ergo",
+   "field": "pcr",
+   "from": "2.574e-08",
+   "to": "3e-08",
+   "pct": 16.6,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "field": "pin",
+   "from": "1e-07",
+   "to": "9.8e-08",
+   "pct": -2.0,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "field": "pout",
+   "from": "4e-07",
+   "to": "2.94e-07",
+   "pct": -26.5,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "field": "pcr",
+   "from": "2e-09",
+   "to": "2.94e-09",
+   "pct": 47.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "field": "pin",
+   "from": "1.5e-07",
+   "to": "3.4e-08",
+   "pct": -77.3,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "field": "pcr",
+   "from": "3e-09",
+   "to": "1.65e-08",
+   "pct": 450.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-3-27b-it",
+   "name": "Google: Gemma 3 27B",
+   "field": "pout",
+   "from": "1.6e-07",
+   "to": "4.5e-07",
+   "pct": 181.2,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-3-27b-it",
+   "name": "Google: Gemma 3 27B",
+   "field": "pcr",
+   "from": null,
+   "to": "4e-08",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.5-35b-a3b",
+   "name": "Qwen: Qwen3.5-35B-A3B",
+   "field": "pin",
+   "from": "6.5e-08",
+   "to": "1.5e-07",
+   "pct": 130.8,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.5-35b-a3b",
+   "name": "Qwen: Qwen3.5-35B-A3B",
+   "field": "pout",
+   "from": "7.5e-07",
+   "to": "1e-06",
+   "pct": 33.3,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.5-35b-a3b",
+   "name": "Qwen: Qwen3.5-35B-A3B",
+   "field": "pcr",
+   "from": "3.25e-08",
+   "to": "5e-08",
+   "pct": 53.8,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pin",
+   "from": "4.9e-08",
+   "to": "8.5e-08",
+   "pct": 73.5,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pout",
+   "from": "7.2e-08",
+   "to": "1.25e-07",
+   "pct": 73.6,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "field": "pcr",
+   "from": "4.4e-08",
+   "to": "7.65e-08",
+   "pct": 73.9,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "field": "pin",
+   "from": "1.5e-07",
+   "to": "3.4e-08",
+   "pct": -77.3,
+   "direction": "down"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "field": "pcr",
+   "from": "3e-09",
+   "to": "1.65e-08",
+   "pct": 450.0,
+   "direction": "up"
+  }
+ ],
+ "counts": {
+  "models": 479,
+  "added": 0,
+  "removed": 0,
+  "price_changes": 18,
+  "drops": 4,
+  "hikes": 14
+ },
+ "baseline": "2026-12-19"
+}
