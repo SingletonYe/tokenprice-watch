@@ -252,6 +252,7 @@
  "moonshotai/kimi-k3": "MoonshotAI: Kimi K3",
  "moonshotai/kimi-k3.1-pro": "MoonshotAI: Kimi K3.1 Pro",
  "moonshotai/kimi-k3.1-pro:batch": "MoonshotAI: Kimi K3.1 Pro (batch)",
+ "moonshotai/kimi-k3.1-pro:tee": "MoonshotAI: Kimi K3.1 Pro (TEE)",
  "moonshotai/kimi-k3:batch": "MoonshotAI: Kimi K3 (batch)",
  "moonshotai/kimi-k3:tee": "MoonshotAI: Kimi K3 (TEE)",
  "morph/morph-v3-fast": "Morph: Morph V3 Fast",
@@ -518,6 +519,7 @@
  "thinkingmachines/inkling-2-mini:tee": "Thinking Machines: Inkling 2 Mini (TEE)",
  "thinkingmachines/inkling-2-small": "Thinking Machines: Inkling 2 Small",
  "thinkingmachines/inkling-2-small:free": "Thinking Machines: Inkling 2 Small (free)",
+ "thinkingmachines/inkling-2-small:tee": "Thinking Machines: Inkling 2 Small (TEE)",
  "thinkingmachines/inkling-small": "Thinking Machines: Inkling Small",
  "thinkingmachines/inkling-small:batch": "Thinking Machines: Inkling Small (batch)",
  "thinkingmachines/inkling-small:free": "Thinking Machines: Inkling Small (free)",
@@ -574,6 +576,7 @@
  "z-ai/glm-5.3-prime": "Z.ai: GLM 5.3 Prime",
  "z-ai/glm-5.3:batch": "Z.ai: GLM 5.3 (batch)",
  "z-ai/glm-5.3:free": "Z.ai: GLM 5.3 (free)",
+ "z-ai/glm-5.3:tee": "Z.ai: GLM 5.3 (TEE)",
  "z-ai/glm-5.4": "Z.ai: GLM 5.4",
  "z-ai/glm-5v-turbo": "Z.ai: GLM 5V Turbo",
  "~anthropic/claude-fable-latest": "Anthropic: Claude Fable Latest",
@@ -593,6 +596,7 @@
  "~moonshotai/kimi-latest": "MoonshotAI: Kimi Latest",
  "~moonshotai/kimi-latest:tee": "MoonshotAI: Kimi Latest (TEE)",
  "~moonshotai/kimi-pro-latest": "MoonshotAI: Kimi Pro Latest",
+ "~moonshotai/kimi-pro-latest:tee": "MoonshotAI: Kimi Pro Latest (TEE)",
  "~openai/gpt-astra-latest": "OpenAI: GPT Astra Latest",
  "~openai/gpt-luna-latest": "OpenAI: GPT Luna Latest",
  "~openai/gpt-mini-latest": "OpenAI: GPT Mini Latest",
@@ -604,5 +608,6 @@
  "~z-ai/glm-flash-latest": "Z.ai: GLM Flash Latest",
  "~z-ai/glm-flash-latest:tee": "Z.ai: GLM Flash Latest (TEE)",
  "~z-ai/glm-latest": "Z.ai: GLM Latest",
- "~z-ai/glm-latest:free": "Z.ai: GLM Latest (free)"
+ "~z-ai/glm-latest:free": "Z.ai: GLM Latest (free)",
+ "~z-ai/glm-latest:tee": "Z.ai: GLM Latest (TEE)"
 }
