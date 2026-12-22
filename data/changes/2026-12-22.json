@@ -1,0 +1,253 @@
+{
+ "date": "2026-12-22",
+ "added": [
+  {
+   "id": "anthropic/claude-opus-5.6",
+   "name": "Anthropic: Claude Opus 5.6"
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.6",
+   "name": "Anthropic: Claude Sonnet 5.6"
+  },
+  {
+   "id": "openai/gpt-6.2-cyber",
+   "name": "OpenAI: GPT-6.2 Cyber"
+  },
+  {
+   "id": "particle-ai/particle-1:free",
+   "name": "Particle AI: Particle-1 (free)"
+  },
+  {
+   "id": "subquadratic/subq-savant-1.5",
+   "name": "Subquadratic: SubQ Savant 1.5"
+  }
+ ],
+ "removed": [],
+ "price_changes": [
+  {
+   "id": "amazon/ergo-1.0:batch",
+   "name": "Amazon Ergo (batch)",
+   "field": "pin",
+   "from": "5e-07",
+   "to": "4.39e-07",
+   "pct": -12.2,
+   "direction": "down"
+  },
+  {
+   "id": "amazon/ergo-1.0:batch",
+   "name": "Amazon Ergo (batch)",
+   "field": "pout",
+   "from": "1.5e-06",
+   "to": "1.327e-06",
+   "pct": -11.5,
+   "direction": "down"
+  },
+  {
+   "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+   "name": "Venice: Uncensored",
+   "field": "pin",
+   "from": "2e-07",
+   "to": "1e-07",
+   "pct": -50.0,
+   "direction": "down"
+  },
+  {
+   "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+   "name": "Venice: Uncensored",
+   "field": "pout",
+   "from": "9e-07",
+   "to": "4.5e-07",
+   "pct": -50.0,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "field": "pout",
+   "from": "6e-07",
+   "to": "4.6e-07",
+   "pct": -23.3,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "field": "pcr",
+   "from": "1.65e-08",
+   "to": "9e-09",
+   "pct": -45.5,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+   "field": "pout",
+   "from": "1.96e-07",
+   "to": "1.94e-07",
+   "pct": -1.0,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-3-4b-it",
+   "name": "Google: Gemma 3 4B",
+   "field": "pin",
+   "from": "5e-08",
+   "to": "4e-08",
+   "pct": -20.0,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-3-4b-it",
+   "name": "Google: Gemma 3 4B",
+   "field": "pout",
+   "from": "1e-07",
+   "to": "5e-08",
+   "pct": -50.0,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-3-4b-it",
+   "name": "Google: Gemma 3 4B",
+   "field": "pcr",
+   "from": null,
+   "to": "2e-08",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "name": "MiniMax: MiniMax M3.1 Flash",
+   "field": "pin",
+   "from": "7.5e-08",
+   "to": "1.5e-07",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "name": "MiniMax: MiniMax M3.1 Flash",
+   "field": "pout",
+   "from": "3e-07",
+   "to": "6e-07",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "name": "MiniMax: MiniMax M3.1 Flash",
+   "field": "pcr",
+   "from": "7.5e-09",
+   "to": "1.5e-08",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "openai/gpt-oss-120b",
+   "name": "OpenAI: gpt-oss-120b",
+   "field": "pin",
+   "from": "3.7e-08",
+   "to": "9e-08",
+   "pct": 143.2,
+   "direction": "up"
+  },
+  {
+   "id": "openai/gpt-oss-120b",
+   "name": "OpenAI: gpt-oss-120b",
+   "field": "pout",
+   "from": "1.7e-07",
+   "to": "3.6e-07",
+   "pct": 111.8,
+   "direction": "up"
+  },
+  {
+   "id": "openai/gpt-oss-120b",
+   "name": "OpenAI: gpt-oss-120b",
+   "field": "pcr",
+   "from": "1.85e-08",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-5.3-flash",
+   "name": "Z.ai: GLM 5.3 Flash",
+   "field": "pin",
+   "from": "4.2e-08",
+   "to": "1.1e-07",
+   "pct": 161.9,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-5.3-flash",
+   "name": "Z.ai: GLM 5.3 Flash",
+   "field": "pout",
+   "from": "1.84e-07",
+   "to": "6e-07",
+   "pct": 226.1,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-5.3-flash",
+   "name": "Z.ai: GLM 5.3 Flash",
+   "field": "pcr",
+   "from": "4.1e-08",
+   "to": "2e-08",
+   "pct": -51.2,
+   "direction": "down"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "field": "pout",
+   "from": "6e-07",
+   "to": "4.6e-07",
+   "pct": -23.3,
+   "direction": "down"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "field": "pcr",
+   "from": "1.65e-08",
+   "to": "9e-09",
+   "pct": -45.5,
+   "direction": "down"
+  },
+  {
+   "id": "~z-ai/glm-flash-latest",
+   "name": "Z.ai: GLM Flash Latest",
+   "field": "pin",
+   "from": "4.2e-08",
+   "to": "1.1e-07",
+   "pct": 161.9,
+   "direction": "up"
+  },
+  {
+   "id": "~z-ai/glm-flash-latest",
+   "name": "Z.ai: GLM Flash Latest",
+   "field": "pout",
+   "from": "1.84e-07",
+   "to": "6e-07",
+   "pct": 226.1,
+   "direction": "up"
+  },
+  {
+   "id": "~z-ai/glm-flash-latest",
+   "name": "Z.ai: GLM Flash Latest",
+   "field": "pcr",
+   "from": "4.1e-08",
+   "to": "2e-08",
+   "pct": -51.2,
+   "direction": "down"
+  }
+ ],
+ "counts": {
+  "models": 489,
+  "added": 5,
+  "removed": 0,
+  "price_changes": 24,
+  "drops": 13,
+  "hikes": 11
+ },
+ "baseline": "2026-12-21"
+}
