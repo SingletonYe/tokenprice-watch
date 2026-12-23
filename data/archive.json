@@ -240,6 +240,18 @@
   "ci": null
  },
  {
+  "id": "inclusionai/ling-3.0-flash",
+  "name": "inclusionAI: Ling 3.0 Flash",
+  "last_seen": "2026-12-22",
+  "ctx": 262144,
+  "pin": "2.1e-08",
+  "pout": "6.3e-08",
+  "pcr": "4.2e-09",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
   "id": "inclusionai/ling-3.0-flash-vl",
   "name": "inclusionAI: Ling 3.0 Flash VL",
   "last_seen": "2026-12-15",
@@ -679,6 +691,30 @@
   "pin": "7e-07",
   "pout": "7e-07",
   "pcr": null,
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "nousresearch/hermes-4-405b",
+  "name": "Nous: Hermes 4 405B",
+  "last_seen": "2026-12-22",
+  "ctx": 131072,
+  "pin": "1e-06",
+  "pout": "3e-06",
+  "pcr": "2e-07",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "nvidia/nemotron-3-nano-30b-a3b",
+  "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
+  "last_seen": "2026-12-22",
+  "ctx": 262144,
+  "pin": "6e-08",
+  "pout": "2.4e-07",
+  "pcr": "1.2e-08",
   "pcw": null,
   "iq": null,
   "ci": null
@@ -1182,6 +1218,18 @@
   "ctx": 131072,
   "pin": "6.5e-07",
   "pout": "7.5e-07",
+  "pcr": null,
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "scaledown/toolcall-fast:free",
+  "name": "ScaleDown: Toolcall Fast (free)",
+  "last_seen": "2026-12-22",
+  "ctx": 100000,
+  "pin": "0",
+  "pout": "0",
   "pcr": null,
   "pcw": null,
   "iq": null,
