@@ -1344,6 +1344,18 @@
   "ci": null
  },
  {
+  "id": "thinkingmachines/inkling-small",
+  "name": "Thinking Machines: Inkling Small",
+  "last_seen": "2026-12-23",
+  "ctx": 524288,
+  "pin": "4.5e-07",
+  "pout": "1.2e-06",
+  "pcr": "1e-07",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
   "id": "thinkingmachines/inkling-small:free",
   "name": "Thinking Machines: Inkling Small (free)",
   "last_seen": "2026-11-03",
