@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-25",
+ "added": [],
+ "removed": [],
+ "price_changes": [
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pout",
+   "from": "1.5016e-06",
+   "to": "1.5069e-06",
+   "pct": 0.4,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "field": "pin",
+   "from": "6.6e-07",
+   "to": "1.32e-06",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "field": "pout",
+   "from": "1.98e-06",
+   "to": "3.96e-06",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "field": "pcr",
+   "from": "2.2e-08",
+   "to": "4.4e-08",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "field": "pin",
+   "from": "2e-08",
+   "to": "1.3e-08",
+   "pct": -35.0,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "field": "pout",
+   "from": "1e-07",
+   "to": "2.1e-07",
+   "pct": 110.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "field": "pcr",
+   "from": "1.8e-08",
+   "to": "6e-09",
+   "pct": -66.7,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+   "field": "pin",
+   "from": "2.8e-08",
+   "to": "2.7e-08",
+   "pct": -3.6,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+   "field": "pout",
+   "from": "1.08e-07",
+   "to": "1.59e-07",
+   "pct": 47.2,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-4-31b-it",
+   "name": "Google: Gemma 4 31B",
+   "field": "pin",
+   "from": "2e-07",
+   "to": "6.9e-08",
+   "pct": -65.5,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-31b-it",
+   "name": "Google: Gemma 4 31B",
+   "field": "pout",
+   "from": "4e-07",
+   "to": "1.15e-07",
+   "pct": -71.2,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-31b-it",
+   "name": "Google: Gemma 4 31B",
+   "field": "pcr",
+   "from": null,
+   "to": "3.4e-08",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "moonshotai/kimi-k3:tee",
+   "name": "MoonshotAI: Kimi K3 (TEE)",
+   "field": "pin",
+   "from": "1.85e-06",
+   "to": "2.3e-06",
+   "pct": 24.3,
+   "direction": "up"
+  },
+  {
+   "id": "moonshotai/kimi-k3:tee",
+   "name": "MoonshotAI: Kimi K3 (TEE)",
+   "field": "pout",
+   "from": "9.5e-06",
+   "to": "1.2e-05",
+   "pct": 26.3,
+   "direction": "up"
+  },
+  {
+   "id": "moonshotai/kimi-k3:tee",
+   "name": "MoonshotAI: Kimi K3 (TEE)",
+   "field": "pcr",
+   "from": "1.40045e-07",
+   "to": "1.7411e-07",
+   "pct": 24.3,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.5-plus-20260420",
+   "name": "Qwen: Qwen3.5 Plus 2026-04-20",
+   "field": "pcr",
+   "from": null,
+   "to": "3e-08",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.6-flash",
+   "name": "Qwen: Qwen3.6 Flash",
+   "field": "pcr",
+   "from": null,
+   "to": "1.875e-08",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.6-plus",
+   "name": "Qwen: Qwen3.6 Plus",
+   "field": "pcr",
+   "from": null,
+   "to": "3.25e-08",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-5.3",
+   "name": "Z.ai: GLM 5.3",
+   "field": "pin",
+   "from": "7.74e-08",
+   "to": "4.5e-07",
+   "pct": 481.4,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-5.3",
+   "name": "Z.ai: GLM 5.3",
+   "field": "pout",
+   "from": "1.554e-06",
+   "to": "2e-06",
+   "pct": 28.7,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-5.3",
+   "name": "Z.ai: GLM 5.3",
+   "field": "pcr",
+   "from": "7.65e-08",
+   "to": "0",
+   "pct": null,
+   "direction": "down"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "field": "pin",
+   "from": "2e-08",
+   "to": "1.3e-08",
+   "pct": -35.0,
+   "direction": "down"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "field": "pout",
+   "from": "1e-07",
+   "to": "2.1e-07",
+   "pct": 110.0,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "field": "pcr",
+   "from": "1.8e-08",
+   "to": "6e-09",
+   "pct": -66.7,
+   "direction": "down"
+  },
+  {
+   "id": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "field": "pin",
+   "from": "6.6e-07",
+   "to": "1.32e-06",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "field": "pout",
+   "from": "1.98e-06",
+   "to": "3.96e-06",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "field": "pcr",
+   "from": "2.2e-08",
+   "to": "4.4e-08",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "~moonshotai/kimi-latest:tee",
+   "name": "MoonshotAI: Kimi Latest (TEE)",
+   "field": "pin",
+   "from": "1.85e-06",
+   "to": "2.3e-06",
+   "pct": 24.3,
+   "direction": "up"
+  },
+  {
+   "id": "~moonshotai/kimi-latest:tee",
+   "name": "MoonshotAI: Kimi Latest (TEE)",
+   "field": "pout",
+   "from": "9.5e-06",
+   "to": "1.2e-05",
+   "pct": 26.3,
+   "direction": "up"
+  },
+  {
+   "id": "~moonshotai/kimi-latest:tee",
+   "name": "MoonshotAI: Kimi Latest (TEE)",
+   "field": "pcr",
+   "from": "1.40045e-07",
+   "to": "1.7411e-07",
+   "pct": 24.3,
+   "direction": "up"
+  }
+ ],
+ "counts": {
+  "models": 489,
+  "added": 0,
+  "removed": 0,
+  "price_changes": 30,
+  "drops": 8,
+  "hikes": 22
+ },
+ "baseline": "2026-12-24"
+}
