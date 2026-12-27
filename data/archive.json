@@ -624,6 +624,18 @@
   "ci": null
  },
  {
+  "id": "moonshotai/kimi-k3:tee",
+  "name": "MoonshotAI: Kimi K3 (TEE)",
+  "last_seen": "2026-12-26",
+  "ctx": 1048576,
+  "pin": "2.3e-06",
+  "pout": "1.2e-05",
+  "pcr": "1.7411e-07",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
   "id": "morph/morph-v3-fast:batch",
   "name": "Morph: Morph V3 Fast (batch)",
   "last_seen": "2026-12-17",
@@ -1568,6 +1580,18 @@
   "pout": "7.5e-06",
   "pcr": "7.5e-08",
   "pcw": "8.333333333e-08",
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "~moonshotai/kimi-latest:tee",
+  "name": "MoonshotAI: Kimi Latest (TEE)",
+  "last_seen": "2026-12-26",
+  "ctx": 1048576,
+  "pin": "2.3e-06",
+  "pout": "1.2e-05",
+  "pcr": "1.7411e-07",
+  "pcw": null,
   "iq": null,
   "ci": null
  }

@@ -1,0 +1,387 @@
+{
+ "date": "2026-12-27",
+ "added": [
+  {
+   "id": "deepseek/deepseek-v3.2:tee",
+   "name": "DeepSeek: DeepSeek V3.2 (TEE)"
+  },
+  {
+   "id": "meta/muse-glimmer-1.5:tee",
+   "name": "Meta: Muse Glimmer 1.5 (TEE)"
+  },
+  {
+   "id": "mistralai/mistral-nemo:tee",
+   "name": "Mistral: Mistral Nemo (TEE)"
+  },
+  {
+   "id": "openai/gpt-oss-120b:tee",
+   "name": "OpenAI: gpt-oss-120b (TEE)"
+  },
+  {
+   "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+   "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)"
+  },
+  {
+   "id": "qwen/qwen3-coder-next:tee",
+   "name": "Qwen: Qwen3 Coder Next (TEE)"
+  },
+  {
+   "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+   "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)"
+  }
+ ],
+ "removed": [
+  {
+   "id": "moonshotai/kimi-k3:tee",
+   "name": "MoonshotAI: Kimi K3 (TEE)"
+  },
+  {
+   "id": "~moonshotai/kimi-latest:tee",
+   "name": "MoonshotAI: Kimi Latest (TEE)"
+  }
+ ],
+ "price_changes": [
+  {
+   "id": "amazon/ergo-1.0:tee",
+   "name": "Amazon Ergo (TEE)",
+   "field": "pin",
+   "from": "8.5e-07",
+   "to": "1.6e-06",
+   "pct": 88.2,
+   "direction": "up"
+  },
+  {
+   "id": "amazon/ergo-1.0:tee",
+   "name": "Amazon Ergo (TEE)",
+   "field": "pout",
+   "from": "2.65e-06",
+   "to": "5.05e-06",
+   "pct": 90.6,
+   "direction": "up"
+  },
+  {
+   "id": "amazon/ergo-1.0:tee",
+   "name": "Amazon Ergo (TEE)",
+   "field": "pcr",
+   "from": "2.8475e-08",
+   "to": "5.44e-08",
+   "pct": 91.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "field": "pin",
+   "from": "4.5e-08",
+   "to": "4e-08",
+   "pct": -11.1,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "field": "pout",
+   "from": "2.5e-07",
+   "to": "3e-07",
+   "pct": 20.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "field": "pcr",
+   "from": "2.5e-09",
+   "to": "1.11e-08",
+   "pct": 344.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+   "field": "pin",
+   "from": "2.1e-07",
+   "to": "3e-07",
+   "pct": 42.9,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+   "field": "pout",
+   "from": "1.1e-06",
+   "to": "1.2e-06",
+   "pct": 9.1,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+   "field": "pcr",
+   "from": "2.1e-09",
+   "to": "6e-09",
+   "pct": 185.7,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+   "field": "pin",
+   "from": "2.6e-08",
+   "to": "2e-08",
+   "pct": -23.1,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+   "field": "pout",
+   "from": "1.51e-07",
+   "to": "1.15e-07",
+   "pct": -23.8,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-3-27b-it",
+   "name": "Google: Gemma 3 27B",
+   "field": "pout",
+   "from": "1.6e-07",
+   "to": "4.5e-07",
+   "pct": 181.2,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-3-27b-it",
+   "name": "Google: Gemma 3 27B",
+   "field": "pcr",
+   "from": null,
+   "to": "4e-08",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-4-31b-it:tee",
+   "name": "Google: Gemma 4 31B (TEE)",
+   "field": "pin",
+   "from": "9.6e-08",
+   "to": "9.5e-08",
+   "pct": -1.0,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-31b-it:tee",
+   "name": "Google: Gemma 4 31B (TEE)",
+   "field": "pout",
+   "from": "2.96e-07",
+   "to": "2.9e-07",
+   "pct": -2.0,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-31b-it:tee",
+   "name": "Google: Gemma 4 31B (TEE)",
+   "field": "pcr",
+   "from": "5.664e-08",
+   "to": "5.605e-08",
+   "pct": -1.0,
+   "direction": "down"
+  },
+  {
+   "id": "meta/muse-glimmer-1.5",
+   "name": "Meta: Muse Glimmer 1.5",
+   "field": "pin",
+   "from": "3e-07",
+   "to": "2.9e-07",
+   "pct": -3.3,
+   "direction": "down"
+  },
+  {
+   "id": "meta/muse-glimmer-1.5",
+   "name": "Meta: Muse Glimmer 1.5",
+   "field": "pcr",
+   "from": "4e-08",
+   "to": "3.9e-08",
+   "pct": -2.5,
+   "direction": "down"
+  },
+  {
+   "id": "mistralai/mistral-large-2512",
+   "name": "Mistral: Mistral Large 3 2512",
+   "field": "pcr",
+   "from": "5e-08",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "moonshotai/kimi-k3.1-pro:tee",
+   "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+   "field": "pin",
+   "from": "4e-06",
+   "to": "2.7e-06",
+   "pct": -32.5,
+   "direction": "down"
+  },
+  {
+   "id": "moonshotai/kimi-k3.1-pro:tee",
+   "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+   "field": "pout",
+   "from": "2e-05",
+   "to": "1.35e-05",
+   "pct": -32.5,
+   "direction": "down"
+  },
+  {
+   "id": "moonshotai/kimi-k3.1-pro:tee",
+   "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+   "field": "pcr",
+   "from": "4e-07",
+   "to": "2.7e-07",
+   "pct": -32.5,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.8-27b",
+   "name": "Qwen: Qwen3.8 27B",
+   "field": "pin",
+   "from": "6e-08",
+   "to": "4e-08",
+   "pct": -33.3,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.8-27b",
+   "name": "Qwen: Qwen3.8 27B",
+   "field": "pout",
+   "from": "1.96e-06",
+   "to": "2.3e-06",
+   "pct": 17.3,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.8-27b",
+   "name": "Qwen: Qwen3.8 27B",
+   "field": "pcr",
+   "from": "5.9e-08",
+   "to": "2e-08",
+   "pct": -66.1,
+   "direction": "down"
+  },
+  {
+   "id": "tencent/hy4.1-flash:tee",
+   "name": "Tencent: Hy4.1 flash (TEE)",
+   "field": "pin",
+   "from": "1.5e-07",
+   "to": "6e-07",
+   "pct": 300.0,
+   "direction": "up"
+  },
+  {
+   "id": "tencent/hy4.1-flash:tee",
+   "name": "Tencent: Hy4.1 flash (TEE)",
+   "field": "pout",
+   "from": "6e-07",
+   "to": "2.4e-06",
+   "pct": 300.0,
+   "direction": "up"
+  },
+  {
+   "id": "tencent/hy4.1-flash:tee",
+   "name": "Tencent: Hy4.1 flash (TEE)",
+   "field": "pcr",
+   "from": "1.5e-08",
+   "to": "6e-08",
+   "pct": 300.0,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-5.1",
+   "name": "Z.ai: GLM 5.1",
+   "field": "pin",
+   "from": "9.66e-07",
+   "to": "1.95e-06",
+   "pct": 101.9,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-5.1",
+   "name": "Z.ai: GLM 5.1",
+   "field": "pout",
+   "from": "3.036e-06",
+   "to": "6.2e-06",
+   "pct": 104.2,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-5.1",
+   "name": "Z.ai: GLM 5.1",
+   "field": "pcr",
+   "from": "1.794e-07",
+   "to": "3.12e-07",
+   "pct": 73.9,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-5.1:tee",
+   "name": "Z.ai: GLM 5.1 (TEE)",
+   "field": "pin",
+   "from": "1.25e-06",
+   "to": "1.95e-06",
+   "pct": 56.0,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-5.1:tee",
+   "name": "Z.ai: GLM 5.1 (TEE)",
+   "field": "pout",
+   "from": "4e-06",
+   "to": "6.2e-06",
+   "pct": 55.0,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-5.1:tee",
+   "name": "Z.ai: GLM 5.1 (TEE)",
+   "field": "pcr",
+   "from": "2e-07",
+   "to": "3.12e-07",
+   "pct": 56.0,
+   "direction": "up"
+  },
+  {
+   "id": "~moonshotai/kimi-pro-latest:tee",
+   "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+   "field": "pin",
+   "from": "4e-06",
+   "to": "2.7e-06",
+   "pct": -32.5,
+   "direction": "down"
+  },
+  {
+   "id": "~moonshotai/kimi-pro-latest:tee",
+   "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+   "field": "pout",
+   "from": "2e-05",
+   "to": "1.35e-05",
+   "pct": -32.5,
+   "direction": "down"
+  },
+  {
+   "id": "~moonshotai/kimi-pro-latest:tee",
+   "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+   "field": "pcr",
+   "from": "4e-07",
+   "to": "2.7e-07",
+   "pct": -32.5,
+   "direction": "down"
+  }
+ ],
+ "counts": {
+  "models": 496,
+  "added": 7,
+  "removed": 2,
+  "price_changes": 37,
+  "drops": 16,
+  "hikes": 21
+ },
+ "baseline": "2026-12-26"
+}
