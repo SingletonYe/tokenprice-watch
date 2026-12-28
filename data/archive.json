@@ -24,6 +24,18 @@
   "ci": null
  },
  {
+  "id": "anthropic/claude-opus-4.1:batch",
+  "name": "Anthropic: Claude Opus 4.1 (batch)",
+  "last_seen": "2026-12-27",
+  "ctx": 200000,
+  "pin": "7.5e-06",
+  "pout": "3.75e-05",
+  "pcr": "7.5e-07",
+  "pcw": "9.375e-06",
+  "iq": null,
+  "ci": null
+ },
+ {
   "id": "anthropic/claude-sonnet-4.5:batch",
   "name": "Anthropic: Claude Sonnet 4.5 (batch)",
   "last_seen": "2026-11-29",
@@ -180,6 +192,18 @@
   "ci": null
  },
  {
+  "id": "google/gemini-2.5-pro-preview",
+  "name": "Google: Gemini 2.5 Pro Preview 06-05",
+  "last_seen": "2026-12-27",
+  "ctx": 1048576,
+  "pin": "1.25e-06",
+  "pout": "1e-05",
+  "pcr": "1.25e-07",
+  "pcw": "3.75e-07",
+  "iq": null,
+  "ci": null
+ },
+ {
   "id": "google/gemini-2.5-pro:batch",
   "name": "Google: Gemini 2.5 Pro (batch)",
   "last_seen": "2026-10-20",
@@ -190,6 +214,42 @@
   "pcw": null,
   "iq": 16.1,
   "ci": 33.3
+ },
+ {
+  "id": "google/gemini-3-pro-image-preview",
+  "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
+  "last_seen": "2026-12-27",
+  "ctx": 65536,
+  "pin": "2e-06",
+  "pout": "1.2e-05",
+  "pcr": "2e-07",
+  "pcw": "3.75e-07",
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "google/gemini-3.1-flash-image-preview",
+  "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
+  "last_seen": "2026-12-27",
+  "ctx": 65536,
+  "pin": "5e-07",
+  "pout": "3e-06",
+  "pcr": null,
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "google/gemini-3.1-flash-lite-preview",
+  "name": "Google: Gemini 3.1 Flash Lite Preview",
+  "last_seen": "2026-12-27",
+  "ctx": 1048576,
+  "pin": "2.5e-07",
+  "pout": "1.5e-06",
+  "pcr": "2.5e-08",
+  "pcw": "8.333333333e-08",
+  "iq": null,
+  "ci": null
  },
  {
   "id": "ibm-granite/granite-4.0-h-micro",
