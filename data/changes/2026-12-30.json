@@ -1,0 +1,331 @@
+{
+ "date": "2026-12-30",
+ "added": [],
+ "removed": [],
+ "price_changes": [
+  {
+   "id": "amazon/ergo-1.0:batch",
+   "name": "Amazon Ergo (batch)",
+   "field": "pin",
+   "from": "5e-07",
+   "to": "4.96e-07",
+   "pct": -0.8,
+   "direction": "down"
+  },
+  {
+   "id": "amazon/ergo-1.0:batch",
+   "name": "Amazon Ergo (batch)",
+   "field": "pout",
+   "from": "1.337e-06",
+   "to": "1.451e-06",
+   "pct": 8.5,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pin",
+   "from": "8.9e-07",
+   "to": "9e-07",
+   "pct": 1.1,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pout",
+   "from": "1.5069e-06",
+   "to": "1.7e-06",
+   "pct": 12.8,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pcr",
+   "from": "2e-07",
+   "to": "8e-08",
+   "pct": -60.0,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "field": "pin",
+   "from": "1.5e-08",
+   "to": "1.5e-07",
+   "pct": 900.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "field": "pout",
+   "from": "6e-08",
+   "to": "6e-07",
+   "pct": 900.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "field": "pcr",
+   "from": "3e-10",
+   "to": "3e-09",
+   "pct": 900.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+   "field": "pin",
+   "from": "3.8e-08",
+   "to": "5e-08",
+   "pct": 31.6,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+   "field": "pout",
+   "from": "1.35e-07",
+   "to": "1.5e-07",
+   "pct": 11.1,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+   "field": "pcr",
+   "from": "2e-09",
+   "to": "0",
+   "pct": null,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "field": "pin",
+   "from": "7.5e-08",
+   "to": "4.55e-08",
+   "pct": -39.3,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "field": "pout",
+   "from": "2.25e-07",
+   "to": "2.21e-07",
+   "pct": -1.8,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "field": "pcr",
+   "from": "3.75e-08",
+   "to": "2.275e-08",
+   "pct": -39.3,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-31b-it",
+   "name": "Google: Gemma 4 31B",
+   "field": "pin",
+   "from": "8.3e-08",
+   "to": "6.1e-08",
+   "pct": -26.5,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-31b-it",
+   "name": "Google: Gemma 4 31B",
+   "field": "pout",
+   "from": "1.39e-07",
+   "to": "1.03e-07",
+   "pct": -25.9,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-31b-it",
+   "name": "Google: Gemma 4 31B",
+   "field": "pcr",
+   "from": "4.2e-08",
+   "to": "3.1e-08",
+   "pct": -26.2,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3-30b-a3b-instruct-2507",
+   "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+   "field": "pin",
+   "from": "9e-08",
+   "to": "1e-07",
+   "pct": 11.1,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3-30b-a3b-instruct-2507",
+   "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+   "field": "pout",
+   "from": "3e-07",
+   "to": "3.2e-07",
+   "pct": 6.7,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3-30b-a3b-instruct-2507",
+   "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+   "field": "pcr",
+   "from": null,
+   "to": "5e-08",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "name": "Qwen: Qwen4 35B A3B",
+   "field": "pin",
+   "from": "2e-08",
+   "to": "6e-08",
+   "pct": 200.0,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "name": "Qwen: Qwen4 35B A3B",
+   "field": "pout",
+   "from": "1.5e-07",
+   "to": "3.6e-07",
+   "pct": 140.0,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "name": "Qwen: Qwen4 35B A3B",
+   "field": "pcr",
+   "from": null,
+   "to": "3e-09",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "tencent/hy4-flash",
+   "name": "Tencent: Hy4 flash",
+   "field": "pin",
+   "from": "3.5e-08",
+   "to": "5e-08",
+   "pct": 42.9,
+   "direction": "up"
+  },
+  {
+   "id": "tencent/hy4-flash",
+   "name": "Tencent: Hy4 flash",
+   "field": "pout",
+   "from": "1.405e-07",
+   "to": "2e-07",
+   "pct": 42.3,
+   "direction": "up"
+  },
+  {
+   "id": "tencent/hy4-flash",
+   "name": "Tencent: Hy4 flash",
+   "field": "pcr",
+   "from": "1.5e-09",
+   "to": "3e-09",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-5.2",
+   "name": "Z.ai: GLM 5.2",
+   "field": "pin",
+   "from": "6.2e-07",
+   "to": "6.5e-08",
+   "pct": -89.5,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-5.2",
+   "name": "Z.ai: GLM 5.2",
+   "field": "pout",
+   "from": "2.42e-06",
+   "to": "5.2e-06",
+   "pct": 114.9,
+   "direction": "up"
+  },
+  {
+   "id": "z-ai/glm-5.2",
+   "name": "Z.ai: GLM 5.2",
+   "field": "pcr",
+   "from": "1.4e-07",
+   "to": "5.5e-08",
+   "pct": -60.7,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-5.3",
+   "name": "Z.ai: GLM 5.3",
+   "field": "pin",
+   "from": "4.5e-07",
+   "to": "7.74e-08",
+   "pct": -82.8,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-5.3",
+   "name": "Z.ai: GLM 5.3",
+   "field": "pout",
+   "from": "2e-06",
+   "to": "1.554e-06",
+   "pct": -22.3,
+   "direction": "down"
+  },
+  {
+   "id": "z-ai/glm-5.3",
+   "name": "Z.ai: GLM 5.3",
+   "field": "pcr",
+   "from": "0",
+   "to": "7.65e-08",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "field": "pin",
+   "from": "1.5e-08",
+   "to": "1.5e-07",
+   "pct": 900.0,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "field": "pout",
+   "from": "6e-08",
+   "to": "6e-07",
+   "pct": 900.0,
+   "direction": "up"
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "field": "pcr",
+   "from": "3e-10",
+   "to": "3e-09",
+   "pct": 900.0,
+   "direction": "up"
+  }
+ ],
+ "counts": {
+  "models": 491,
+  "added": 0,
+  "removed": 0,
+  "price_changes": 35,
+  "drops": 13,
+  "hikes": 22
+ },
+ "baseline": "2026-12-29"
+}
