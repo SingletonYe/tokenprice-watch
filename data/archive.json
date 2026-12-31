@@ -444,6 +444,18 @@
   "ci": null
  },
  {
+  "id": "microsoft/phi-4",
+  "name": "Microsoft: Phi 4",
+  "last_seen": "2026-12-30",
+  "ctx": 16384,
+  "pin": "7e-08",
+  "pout": "1.4e-07",
+  "pcr": null,
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
   "id": "microsoft/wizardlm-2-8x22b",
   "name": "WizardLM-2 8x22B",
   "last_seen": "2026-10-19",
@@ -525,6 +537,30 @@
   "pcr": null,
   "pcw": null,
   "iq": 42.7,
+  "ci": null
+ },
+ {
+  "id": "mistralai/codestral-2508",
+  "name": "Mistral: Codestral 2508",
+  "last_seen": "2026-12-30",
+  "ctx": 256000,
+  "pin": "3e-07",
+  "pout": "9e-07",
+  "pcr": "3e-08",
+  "pcw": null,
+  "iq": null,
+  "ci": null
+ },
+ {
+  "id": "mistralai/codestral-2508:batch",
+  "name": "Mistral: Codestral 2508 (batch)",
+  "last_seen": "2026-12-30",
+  "ctx": 256000,
+  "pin": "1.5e-07",
+  "pout": "4.5e-07",
+  "pcr": "1.5e-08",
+  "pcw": null,
+  "iq": null,
   "ci": null
  },
  {

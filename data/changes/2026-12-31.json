@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-31",
+ "added": [],
+ "removed": [
+  {
+   "id": "microsoft/phi-4",
+   "name": "Microsoft: Phi 4"
+  },
+  {
+   "id": "mistralai/codestral-2508",
+   "name": "Mistral: Codestral 2508"
+  },
+  {
+   "id": "mistralai/codestral-2508:batch",
+   "name": "Mistral: Codestral 2508 (batch)"
+  }
+ ],
+ "price_changes": [
+  {
+   "id": "amazon/ergo-1.0:batch",
+   "name": "Amazon Ergo (batch)",
+   "field": "pin",
+   "from": "4.96e-07",
+   "to": "4.68e-07",
+   "pct": -5.6,
+   "direction": "down"
+  },
+  {
+   "id": "amazon/ergo-1.0:batch",
+   "name": "Amazon Ergo (batch)",
+   "field": "pout",
+   "from": "1.451e-06",
+   "to": "1.403e-06",
+   "pct": -3.3,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pin",
+   "from": "9e-07",
+   "to": "1.3e-06",
+   "pct": 44.4,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pout",
+   "from": "1.7e-06",
+   "to": "2.6e-06",
+   "pct": 52.9,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "field": "pcr",
+   "from": "8e-08",
+   "to": "1e-07",
+   "pct": 25.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "name": "DeepSeek: DeepSeek V4.1 Flash",
+   "field": "pcr",
+   "from": "1.8e-08",
+   "to": "2.4e-08",
+   "pct": 33.3,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-3-4b-it",
+   "name": "Google: Gemma 3 4B",
+   "field": "pin",
+   "from": "5e-08",
+   "to": "4e-08",
+   "pct": -20.0,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-3-4b-it",
+   "name": "Google: Gemma 3 4B",
+   "field": "pout",
+   "from": "1e-07",
+   "to": "5e-08",
+   "pct": -50.0,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-3-4b-it",
+   "name": "Google: Gemma 3 4B",
+   "field": "pcr",
+   "from": null,
+   "to": "2e-08",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-4-31b-it",
+   "name": "Google: Gemma 4 31B",
+   "field": "pin",
+   "from": "6.1e-08",
+   "to": "5.9e-08",
+   "pct": -3.3,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-31b-it",
+   "name": "Google: Gemma 4 31B",
+   "field": "pout",
+   "from": "1.03e-07",
+   "to": "9.8e-08",
+   "pct": -4.9,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemma-4-31b-it",
+   "name": "Google: Gemma 4 31B",
+   "field": "pcr",
+   "from": "3.1e-08",
+   "to": "2.9e-08",
+   "pct": -6.5,
+   "direction": "down"
+  },
+  {
+   "id": "openai/gpt-oss-120b:batch",
+   "name": "OpenAI: gpt-oss-120b (batch)",
+   "field": "pcr",
+   "from": null,
+   "to": "1.48e-08",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "openai/gpt-oss-20b:batch",
+   "name": "OpenAI: gpt-oss-20b (batch)",
+   "field": "pcr",
+   "from": null,
+   "to": "1.2e-08",
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.8-27b:batch",
+   "name": "Qwen: Qwen3.8 27B (batch)",
+   "field": "pin",
+   "from": "1.6e-07",
+   "to": "1.2e-07",
+   "pct": -25.0,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.8-27b:batch",
+   "name": "Qwen: Qwen3.8 27B (batch)",
+   "field": "pout",
+   "from": "2e-06",
+   "to": "1.5e-06",
+   "pct": -25.0,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.8-27b:batch",
+   "name": "Qwen: Qwen3.8 27B (batch)",
+   "field": "pcr",
+   "from": "4e-08",
+   "to": "3e-08",
+   "pct": -25.0,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "name": "Qwen: Qwen4 35B A3B",
+   "field": "pin",
+   "from": "6e-08",
+   "to": "2e-08",
+   "pct": -66.7,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "name": "Qwen: Qwen4 35B A3B",
+   "field": "pout",
+   "from": "3.6e-07",
+   "to": "1.5e-07",
+   "pct": -58.3,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "name": "Qwen: Qwen4 35B A3B",
+   "field": "pcr",
+   "from": "3e-09",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "reflection/beam-1.0-501b-a23b",
+   "name": "Reflection: Beam 1.0 501B A23B",
+   "field": "pin",
+   "from": "1.25e-07",
+   "to": "2.6e-07",
+   "pct": 108.0,
+   "direction": "up"
+  },
+  {
+   "id": "reflection/beam-1.0-501b-a23b",
+   "name": "Reflection: Beam 1.0 501B A23B",
+   "field": "pout",
+   "from": "4e-07",
+   "to": "1e-06",
+   "pct": 150.0,
+   "direction": "up"
+  },
+  {
+   "id": "reflection/beam-1.0-501b-a23b",
+   "name": "Reflection: Beam 1.0 501B A23B",
+   "field": "pcr",
+   "from": "1.5e-08",
+   "to": "4e-08",
+   "pct": 166.7,
+   "direction": "up"
+  }
+ ],
+ "counts": {
+  "models": 488,
+  "added": 0,
+  "removed": 3,
+  "price_changes": 23,
+  "drops": 12,
+  "hikes": 11
+ },
+ "baseline": "2026-12-30"
+}
