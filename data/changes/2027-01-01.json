@@ -1,0 +1,399 @@
+{
+ "date": "2027-01-01",
+ "added": [
+  {
+   "id": "z-ai/glm-5.4:tee",
+   "name": "Z.ai: GLM 5.4 (TEE)"
+  }
+ ],
+ "removed": [],
+ "price_changes": [
+  {
+   "id": "amazon/ergo-1.0:batch",
+   "name": "Amazon Ergo (batch)",
+   "field": "pin",
+   "from": "4.68e-07",
+   "to": "4.09e-07",
+   "pct": -12.6,
+   "direction": "down"
+  },
+  {
+   "id": "amazon/ergo-1.0:batch",
+   "name": "Amazon Ergo (batch)",
+   "field": "pout",
+   "from": "1.403e-06",
+   "to": "1.226e-06",
+   "pct": -12.6,
+   "direction": "down"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "name": "DeepSeek: DeepSeek V4.1 Flash",
+   "field": "pin",
+   "from": "5e-08",
+   "to": "1.3e-07",
+   "pct": 160.0,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "name": "DeepSeek: DeepSeek V4.1 Flash",
+   "field": "pout",
+   "from": "2.4e-07",
+   "to": "5.9e-07",
+   "pct": 145.8,
+   "direction": "up"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "name": "DeepSeek: DeepSeek V4.1 Flash",
+   "field": "pcr",
+   "from": "2.4e-08",
+   "to": "2e-09",
+   "pct": -91.7,
+   "direction": "down"
+  },
+  {
+   "id": "google/gemini-3.6-flash",
+   "name": "Google: Gemini 3.6 Flash",
+   "field": "pin",
+   "from": "7.5e-07",
+   "to": "1.5e-06",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.6-flash",
+   "name": "Google: Gemini 3.6 Flash",
+   "field": "pout",
+   "from": "3.75e-06",
+   "to": "7.5e-06",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.6-flash",
+   "name": "Google: Gemini 3.6 Flash",
+   "field": "pcr",
+   "from": "7.5e-08",
+   "to": "1.5e-07",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.6-flash",
+   "name": "Google: Gemini 3.6 Flash",
+   "field": "pcw",
+   "from": "4.166666667e-08",
+   "to": "8.333333333e-08",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.6-flash:batch",
+   "name": "Google: Gemini 3.6 Flash (batch)",
+   "field": "pin",
+   "from": "3.75e-07",
+   "to": "7.5e-07",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.6-flash:batch",
+   "name": "Google: Gemini 3.6 Flash (batch)",
+   "field": "pout",
+   "from": "1.875e-06",
+   "to": "3.75e-06",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.6-flash:batch",
+   "name": "Google: Gemini 3.6 Flash (batch)",
+   "field": "pcr",
+   "from": "3.75e-08",
+   "to": "7.5e-08",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.6-flash:batch",
+   "name": "Google: Gemini 3.6 Flash (batch)",
+   "field": "pcw",
+   "from": "4.166666667e-08",
+   "to": "8.333333333e-08",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.7-flash",
+   "name": "Google: Gemini 3.7 Flash",
+   "field": "pin",
+   "from": "7.5e-07",
+   "to": "1.5e-06",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.7-flash",
+   "name": "Google: Gemini 3.7 Flash",
+   "field": "pout",
+   "from": "3.75e-06",
+   "to": "7.5e-06",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.7-flash",
+   "name": "Google: Gemini 3.7 Flash",
+   "field": "pcr",
+   "from": "7.5e-08",
+   "to": "1.5e-07",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.7-flash",
+   "name": "Google: Gemini 3.7 Flash",
+   "field": "pcw",
+   "from": "4.166666667e-08",
+   "to": "8.333333333e-08",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.7-flash:batch",
+   "name": "Google: Gemini 3.7 Flash (batch)",
+   "field": "pin",
+   "from": "3.75e-07",
+   "to": "7.5e-07",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.7-flash:batch",
+   "name": "Google: Gemini 3.7 Flash (batch)",
+   "field": "pout",
+   "from": "1.875e-06",
+   "to": "3.75e-06",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.7-flash:batch",
+   "name": "Google: Gemini 3.7 Flash (batch)",
+   "field": "pcr",
+   "from": "3.75e-08",
+   "to": "7.5e-08",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.7-flash:batch",
+   "name": "Google: Gemini 3.7 Flash (batch)",
+   "field": "pcw",
+   "from": "4.166666667e-08",
+   "to": "8.333333333e-08",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.8-flash",
+   "name": "Google: Gemini 3.8 Flash",
+   "field": "pin",
+   "from": "8.25e-07",
+   "to": "1.65e-06",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.8-flash",
+   "name": "Google: Gemini 3.8 Flash",
+   "field": "pout",
+   "from": "4.125e-06",
+   "to": "8.25e-06",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.8-flash",
+   "name": "Google: Gemini 3.8 Flash",
+   "field": "pcr",
+   "from": "8.25e-08",
+   "to": "1.65e-07",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.8-flash",
+   "name": "Google: Gemini 3.8 Flash",
+   "field": "pcw",
+   "from": "4.166666667e-08",
+   "to": "8.333333333e-08",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.8-flash:batch",
+   "name": "Google: Gemini 3.8 Flash (batch)",
+   "field": "pin",
+   "from": "3.75e-07",
+   "to": "7.5e-07",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.8-flash:batch",
+   "name": "Google: Gemini 3.8 Flash (batch)",
+   "field": "pout",
+   "from": "1.875e-06",
+   "to": "3.75e-06",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.8-flash:batch",
+   "name": "Google: Gemini 3.8 Flash (batch)",
+   "field": "pcr",
+   "from": "3.75e-08",
+   "to": "7.5e-08",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemini-3.8-flash:batch",
+   "name": "Google: Gemini 3.8 Flash (batch)",
+   "field": "pcw",
+   "from": "4.166666667e-08",
+   "to": "8.333333333e-08",
+   "pct": 100.0,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-4-31b-it",
+   "name": "Google: Gemma 4 31B",
+   "field": "pin",
+   "from": "5.9e-08",
+   "to": "7.9e-08",
+   "pct": 33.9,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-4-31b-it",
+   "name": "Google: Gemma 4 31B",
+   "field": "pout",
+   "from": "9.8e-08",
+   "to": "1.32e-07",
+   "pct": 34.7,
+   "direction": "up"
+  },
+  {
+   "id": "google/gemma-4-31b-it",
+   "name": "Google: Gemma 4 31B",
+   "field": "pcr",
+   "from": "2.9e-08",
+   "to": "3.9e-08",
+   "pct": 34.5,
+   "direction": "up"
+  },
+  {
+   "id": "openai/gpt-oss-safeguard-20b",
+   "name": "OpenAI: gpt-oss-safeguard-20b",
+   "field": "pin",
+   "from": "1.7e-07",
+   "to": "7e-08",
+   "pct": -58.8,
+   "direction": "down"
+  },
+  {
+   "id": "openai/gpt-oss-safeguard-20b",
+   "name": "OpenAI: gpt-oss-safeguard-20b",
+   "field": "pout",
+   "from": "3.6e-07",
+   "to": "2e-07",
+   "pct": -44.4,
+   "direction": "down"
+  },
+  {
+   "id": "openai/gpt-oss-safeguard-20b",
+   "name": "OpenAI: gpt-oss-safeguard-20b",
+   "field": "pcr",
+   "from": "9e-08",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "qwen/qwen3.5-27b",
+   "name": "Qwen: Qwen3.5-27B",
+   "field": "pin",
+   "from": "2.6e-07",
+   "to": "1.95e-07",
+   "pct": -25.0,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.5-27b",
+   "name": "Qwen: Qwen3.5-27B",
+   "field": "pout",
+   "from": "2.6e-06",
+   "to": "1.56e-06",
+   "pct": -40.0,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.6-27b",
+   "name": "Qwen: Qwen3.6 27B",
+   "field": "pin",
+   "from": "4.5e-07",
+   "to": "3.2e-07",
+   "pct": -28.9,
+   "direction": "down"
+  },
+  {
+   "id": "qwen/qwen3.6-27b",
+   "name": "Qwen: Qwen3.6 27B",
+   "field": "pcr",
+   "from": "1e-07",
+   "to": null,
+   "pct": null,
+   "direction": "up"
+  },
+  {
+   "id": "~z-ai/glm-latest:tee",
+   "name": "Z.ai: GLM Latest (TEE)",
+   "field": "pin",
+   "from": "1.8e-06",
+   "to": "1.4e-06",
+   "pct": -22.2,
+   "direction": "down"
+  },
+  {
+   "id": "~z-ai/glm-latest:tee",
+   "name": "Z.ai: GLM Latest (TEE)",
+   "field": "pout",
+   "from": "5.75e-06",
+   "to": "4.4e-06",
+   "pct": -23.5,
+   "direction": "down"
+  },
+  {
+   "id": "~z-ai/glm-latest:tee",
+   "name": "Z.ai: GLM Latest (TEE)",
+   "field": "pcr",
+   "from": "4.5e-07",
+   "to": "2.5998e-07",
+   "pct": -42.2,
+   "direction": "down"
+  }
+ ],
+ "counts": {
+  "models": 489,
+  "added": 1,
+  "removed": 0,
+  "price_changes": 42,
+  "drops": 11,
+  "hikes": 31
+ },
+ "baseline": "2026-12-31"
+}

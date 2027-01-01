@@ -596,6 +596,7 @@
  "z-ai/glm-5.3:free": "Z.ai: GLM 5.3 (free)",
  "z-ai/glm-5.3:tee": "Z.ai: GLM 5.3 (TEE)",
  "z-ai/glm-5.4": "Z.ai: GLM 5.4",
+ "z-ai/glm-5.4:tee": "Z.ai: GLM 5.4 (TEE)",
  "z-ai/glm-5v-turbo": "Z.ai: GLM 5V Turbo",
  "~anthropic/claude-fable-latest": "Anthropic: Claude Fable Latest",
  "~anthropic/claude-haiku-latest": "Anthropic: Claude Haiku Latest",
